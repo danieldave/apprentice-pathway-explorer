@@ -42,7 +42,22 @@ function link(root, href) {
   return root + href;
 }
 
+// Google shows about 60 letters of a title and 155 of a description, so keep to those
+function shortTitle(t) {
+  if (t.length > 60) t = t.replace(/ \| Apprentice Pathways( Explorer)?$/, '');
+  if (t.length > 60 && t.lastIndexOf(':') >= 30) t = t.slice(0, t.lastIndexOf(':'));
+  if (t.length > 60) t = t.replace(/\s*\([^)]*\)/g, '');
+  if (t.length > 60) t = t.replace(/^How to learn /, 'Learn ');
+  for (let n = 58; t.length > 60 && n > 30; n -= 4) t = t.replace(/…$/, '').slice(0, n).replace(/\s\S*$/, '') + '…';
+  return t;
+}
+function shortDesc(d) {
+  return d.length > 155 ? d.slice(0, 152).replace(/\s\S*$/, '').replace(/[,;:.]$/, '') + '…' : d;
+}
+const CREATOR = { '@type': 'Organization', name: 'ByteBusters — Yewa College, Ilaro', address: { '@type': 'PostalAddress', addressLocality: 'Ilaro', addressRegion: 'Ogun State', addressCountry: 'NG' }, parentOrganization: { '@type': 'Organization', name: "Odu'a Investment Foundation" } };
+
 function head({ title, description, root, pathName, jsonld, noindex }) {
+  title = shortTitle(title); description = shortDesc(description);
   const canonical = SITE_URL && pathName !== null ? SITE_URL + '/' + (pathName === 'index.html' ? '' : pathName) : '';
   const ogImg = SITE_URL ? SITE_URL + '/icons/og-image.png' : root + 'icons/og-image.png';
   return `<!DOCTYPE html>
@@ -59,6 +74,9 @@ ${noindex ? '<meta name="robots" content="noindex">\n' : ''}${canonical ? `<link
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:image" content="${ogImg}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(title)}">
+<meta name="twitter:description" content="${esc(description)}">
+<meta name="twitter:image" content="${ogImg}">
 <meta name="theme-color" content="#154536">
 <link rel="manifest" href="${root}manifest.webmanifest">
 <link rel="icon" href="${root}icons/icon.svg" type="image/svg+xml">
@@ -125,6 +143,8 @@ function footer(root) {
         <li><a href="${root}agreement.html">Apprenticeship agreement</a></li>
         <li><a href="${root}passport.html">Skill Passport</a></li>
         <li><a href="${root}card.html">Artisan profile card</a></li>
+        <li><a href="${root}faq.html">Questions &amp; answers (FAQ)</a></li>
+        <li><a href="${root}about.html">About / who built this</a></li>
       </ul>
     </div>
   </div>
@@ -148,6 +168,12 @@ ${extra || ''}</body>
 }
 
 function page({ file, title, description, page, root = '', main, jsonld, bodyAttrs = '', noindex }) {
+  if (!jsonld && !noindex && SITE_URL) {
+    const url = SITE_URL + '/' + (file === 'index.html' ? '' : file);
+    const name = (main.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [, title])[1].replace(/<[^>]+>/g, '').trim();
+    jsonld = [{ '@context': 'https://schema.org', '@type': 'WebPage', name, url, description, inLanguage: 'en-NG', isPartOf: { '@type': 'WebSite', name: SITE_NAME, url: SITE_URL + '/' }, publisher: CREATOR },
+      { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL + '/' }, { '@type': 'ListItem', position: 2, name, item: url }] }];
+  }
   let html = head({ title, description, root, pathName: noindex ? null : file, jsonld, noindex }) +
     `<body data-page="${page}" data-root="${root}"${bodyAttrs}>\n` + header(root, page) + `<main id="main">\n${main}\n</main>\n` + footer(root) + scripts(root, page);
   if (PREVIEW && file === 'index.html') {
@@ -169,9 +195,10 @@ const sample = (id) => D.TRADES.find((t) => t.id === id);
 const shortOnes = D.TRADES.filter((t) => t.months[0] <= 1).sort((a, b) => a.title.localeCompare(b.title));
 written.push(page({
   file: 'index.html', page: 'home',
-  title: `${SITE_NAME} | Trades, careers & apprenticeships in Nigeria`,
+  title: `${SITE_NAME}: Learn a Trade in Nigeria`,
   description: `Explore ${D.TRADES.length} trades, careers and skills in Nigeria. See training paths, years required, skills and the first step to take, then build a free personal learning plan.`,
-  jsonld: { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, description: 'Apprenticeship and trade pathways in Nigeria', inLanguage: 'en-NG' },
+  jsonld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url: SITE_URL + '/', description: 'Apprenticeship and trade pathways in Nigeria', inLanguage: 'en-NG', publisher: CREATOR },
+    { '@context': 'https://schema.org', '@type': 'WebApplication', '@id': SITE_URL + '/#app', name: SITE_NAME, url: SITE_URL + '/', description: `Free guide to ${D.TRADES.length} trades, careers and skills in Nigeria: training time, skills, certificates and the first step, with a career quiz, learning-plan builder and apprentice tools.`, applicationCategory: 'EducationalApplication', operatingSystem: 'Any', isAccessibleForFree: true, inLanguage: 'en-NG', offers: { '@type': 'Offer', price: '0', priceCurrency: 'NGN' }, creator: CREATOR }],
   main: `
   <section class="mat hero">
     <div class="wrap hero-grid">
@@ -493,7 +520,7 @@ written.push(page({
 /* ---------------- OPPORTUNITIES ---------------- */
 written.push(page({
   file: 'opportunities.html', page: 'opportunities',
-  title: `Apprenticeship programmes, trade tests & certificates in Nigeria | ${SITE_NAME}`,
+  title: `Apprenticeship programmes & trade tests in Nigeria`,
   description: 'National apprenticeship and skills programmes in Nigeria (SUPA, TVET, 3MTT, NDE), trade tests, NABTEB and NSQ certificates, and where to get help in every state and the FCT.',
   main: `
   <section class="mat page-head">
@@ -570,7 +597,7 @@ const AG_FAQ = [
 ];
 written.push(page({
   file: 'ask-a-master.html', page: 'tools',
-  title: `10 questions to ask a master before you start an apprenticeship | Apprentice Pathways`,
+  title: `10 questions to ask a master before an apprenticeship`,
   description: 'A free printable card: the 10 questions every young person in Nigeria should ask a master before joining a workshop, with what a good answer sounds like.',
   jsonld: [{ '@type': 'HowTo', name: 'How to choose a master for an apprenticeship in Nigeria', step: [{"@type": "HowToStep", "name": "How long will my training last?", "text": "Ask for the number of months or years. Compare it with the usual time on the trade page. If it is much longer, ask why."}, {"@type": "HowToStep", "name": "What will I pay, and when?", "text": "Ask for the full fee, what it covers, and whether you can pay in parts. Ask what happens to the money if training stops early."}, {"@type": "HowToStep", "name": "What days and hours will I work?", "text": "A fair workshop gives you rest days and time for church, mosque or school. Write the hours down."}, {"@type": "HowToStep", "name": "What exactly will I learn, and in what order?", "text": "Ask the master to list the skills. Tick them off in your Skill Passport as you learn each one."}, {"@type": "HowToStep", "name": "Who will teach me: you or a senior apprentice?", "text": "Both are normal. You should still get time with the master on the hard skills."}, {"@type": "HowToStep", "name": "Which safety gear will I use, and who provides it?", "text": "Goggles, gloves, boots or a mask, depending on the trade. No gear means real danger. Do not start without it."}, {"@type": "HowToStep", "name": "Will you help me take a trade test or NSQ certificate?", "text": "A certificate lets you prove your skill anywhere in Nigeria. Ask when you can sit for it."}, {"@type": "HowToStep", "name": "What does the freedom ceremony cost?", "text": "Ask now, not at the end. Agree the amount and put it in the written agreement."}, {"@type": "HowToStep", "name": "Can I speak to someone you trained before?", "text": "A good master is proud of past apprentices. Talk to one and ask how they were treated."}, {"@type": "HowToStep", "name": "Will we sign a written agreement with a witness?", "text": "Use the free Apprenticeship Agreement tool. Your parent or guardian should sign too."}] }],
   main: toolHead('Ask a Master', 'Ask a Master: 10 questions before you join', 'before you agree to learn a trade, ask the master these 10 questions and write down the answers. A good master answers them gladly. Print the card or save it on your phone and take it with you.') + `
@@ -606,7 +633,7 @@ written.push(page({
 
 written.push(page({
   file: 'agreement.html', page: 'tools',
-  title: `Apprenticeship agreement template for Nigeria (free, printable) | Apprentice Pathways`,
+  title: `Free apprenticeship agreement template for Nigeria`,
   description: 'Write a fair apprenticeship agreement in Nigeria: length, fees, hours, trade test and freedom terms, with a fairness check. Free and printable.',
   jsonld: [faqLD(AG_FAQ), { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Apprenticeship Agreement Builder', applicationCategory: 'EducationalApplication', operatingSystem: 'Any', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'NGN' }, inLanguage: 'en-NG' }],
   main: toolHead('Agreement', 'Apprenticeship Agreement Builder', 'agree the length, fee, hours and freedom terms <strong>in writing</strong> before training starts, with a guardian or witness present. Fill the form, read the fairness check, then print and sign.') + `
@@ -672,7 +699,7 @@ const PP_FAQ = [
 ];
 written.push(page({
   file: 'passport.html', page: 'tools',
-  title: `Skill Passport: digital apprentice logbook confirmed by your master | Apprentice Pathways`,
+  title: `Skill Passport: apprentice logbook confirmed by your master`,
   description: 'Track every skill you learn as an apprentice. Your master confirms each one with a PIN; share a signed link or QR code with customers or examiners.',
   jsonld: [faqLD(PP_FAQ)],
   main: toolHead('Skill Passport', 'Skill Passport', 'a logbook of your trade skills. Tick a skill when you can do it alone; your master confirms it with a PIN. Share a signed link as proof of practice.') + `
@@ -791,6 +818,66 @@ written.push(page({
   </section>`
 }));
 
+/* ---------------- FAQ (AEO) ---------------- */
+const quick = D.TRADES.filter((t) => t.months[0] <= 1).map((t) => t.title).slice(0, 6);
+const SITE_FAQ = [
+  ['How do I choose a trade to learn in Nigeria?', 'Start with what you enjoy (working with your hands, people, machines, food, design or computers), how long you can train and how much you can spend to start. Take the free Pathway Finder quiz: it suggests trades that match your answers, then you can open each one to see the training time, skills and first step.', 'planner.html'],
+  ['How long does an apprenticeship take in Nigeria?', 'It depends on the trade and the master. Short skills can take about a month, while trades such as welding, electrical installation or auto mechanics often take one to three years or more. Every trade page shows a typical range.', 'trades.html'],
+  ['Which skills can I learn in about a month?', `Some short skills can start bringing in money quickly, for example ${quick.join(', ')}. You still need practice after the course to get good.`, 'index.html'],
+  ['How much does it cost to learn a trade?', 'Costs differ from town to town and master to master. Some masters charge a training fee, some ask for tools or a freedom ceremony, and some government programmes are free. Ask about every cost at the start and write it down in an agreement.', 'ask-a-master.html'],
+  ['What does "freedom" mean in an apprenticeship?', 'Freedom (sometimes called settlement) is when your master says you are ready to work on your own, often with a small ceremony. Agree before you start what you will receive at freedom, such as a letter of completion or starter tools.', 'agreement.html'],
+  ['What is the Igba Boi apprenticeship system?', 'Igba Boi (or Igba Odibo) is a traditional Igbo business apprenticeship. A young person serves and learns from a trader or business owner for some years, and at the end the master helps set them up in their own business.', 'trades.html'],
+  ['Can I get a certificate for my trade in Nigeria?', 'Yes. Trade tests are graded III, II and I, NABTEB offers Modular Trade Certificates, and the Nigerian Skills Qualification (NSQ) is overseen by the NBTE. A certificate can help you get jobs, contracts and loans.', 'opportunities.html'],
+  ['Are there free government skills programmes?', `There are national programmes such as ${D.OPPORTUNITIES.slice(0, 4).map((o) => o.name + ' (' + o.by + ')').join(', ')}. Always check details on the official website. Real government programmes never ask you to pay an agent.`, 'opportunities.html'],
+  ['What should I ask a master before I start?', 'Ask how long training takes, what it costs, the working hours, what you will learn each stage, whether you will take a trade test and what happens at freedom. Our "Ask a Master" card lists 10 questions you can print or keep on your phone.', 'ask-a-master.html'],
+  ['Should I sign an agreement with my master?', 'Yes. A simple written agreement, signed in front of a parent, guardian or witness, protects both you and your master. Our free agreement builder helps you write one and checks that it is fair. It is not legal advice.', 'agreement.html'],
+  ['Is Apprentice Pathways Explorer free? Does it save my details?', 'Yes, it is free and you do not need to sign up. Your profile, plans and progress are saved on your own phone or computer, not on our server.', 'dashboard.html'],
+  ['Who built Apprentice Pathways Explorer?', "Students of the ByteBusters coding club at Yewa College, Ilaro, Ogun State, built it. ByteBusters is a programme of Odu'a Investment Foundation.", 'about.html']
+];
+written.push(page({
+  file: 'faq.html', page: 'faq',
+  title: `Apprenticeship and trade questions in Nigeria | ${SITE_NAME}`,
+  description: 'Simple answers about learning a trade in Nigeria: how long it takes, costs, freedom, Igba Boi, trade tests, NABTEB and free programmes.',
+  jsonld: [faqLD(SITE_FAQ), { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL + '/' }, { '@type': 'ListItem', position: 2, name: 'Questions & answers', item: SITE_URL + '/faq.html' }] }],
+  main: `
+  <section class="mat page-head"><div class="wrap">
+    <p class="crumbs"><a href="${link('', 'index.html')}">Home</a><span>/</span><span>Questions &amp; answers</span></p>
+    <h1>Questions about trades and apprenticeships</h1>
+    <p class="answer-box"><b data-i18n="trade.quick">Quick answer</b>: pick a trade that fits what you enjoy, agree the length, fee and freedom terms in writing before you start, and aim for a trade test or NABTEB certificate at the end.</p>
+  </div></section>
+  <section class="section"><div class="wrap" style="max-width:860px">
+    <div class="faq">${SITE_FAQ.map(([q, a, href]) => `<details class="faq-item" open><summary><h2 style="font-size:1.1rem;display:inline">${esc(q)}</h2></summary><p>${esc(a)} <a href="${href}">Read more</a></p></details>`).join('')}</div>
+  </div></section>`
+}));
+
+/* ---------------- ABOUT ---------------- */
+written.push(page({
+  file: 'about.html', page: 'about',
+  title: `About ${SITE_NAME} and who built it`,
+  description: "Apprentice Pathways Explorer was built by students of the ByteBusters coding club at Yewa College, Ilaro, Ogun State, a programme of Odu'a Investment Foundation.",
+  jsonld: [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: `About ${SITE_NAME}`, url: SITE_URL + '/about.html', publisher: CREATOR },
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL + '/' }, { '@type': 'ListItem', position: 2, name: 'About', item: SITE_URL + '/about.html' }] }],
+  main: `
+  <section class="mat page-head"><div class="wrap">
+    <p class="crumbs"><a href="${link('', 'index.html')}">Home</a><span>/</span><span>About</span></p>
+    <h1>About this site: who built it</h1>
+    <p class="answer-box"><b>In short</b>: a free guide to trades and apprenticeships in Nigeria, made by secondary school students in the ByteBusters coding club at Yewa College, Ilaro, Ogun State. ByteBusters is run by Odu'a Investment Foundation.</p>
+  </div></section>
+  <section class="section"><div class="wrap" style="max-width:860px">
+    <h2>Why we built it</h2>
+    <p>Many young people around us want to learn a trade but do not know how long it takes, what it costs, or what to ask before joining a workshop. We wanted one free place, on any phone, that explains ${D.TRADES.length} trades, careers and skills in simple words and helps you plan your first step.</p>
+    <h2>Who built it</h2>
+    <p>A team of students at the Yewa College ByteBusters centre researched the trades, wrote the guides and coded the website and its tools, with guidance from the ByteBusters Centre Lead. Along the way we learned HTML, CSS, JavaScript, how to put a website online with Vercel, and how search engines read pages.</p>
+    <h2>What it is, and is not</h2>
+    <ul>
+      <li>It is a free learning guide. Training times are typical ranges; masters, towns and centres differ.</li>
+      <li>It is <b>not</b> a government agency or a training centre. Always check programme details on official websites before you apply, and never pay an agent for a government programme.</li>
+      <li>Your profile and plans stay on your own device.</li>
+    </ul>
+    <p>Read the <a href="faq.html">questions and answers</a>, or go back to the <a href="${link('', 'index.html')}">home page</a>.</p>
+  </div></section>`
+}));
+
 /* ---------------- OFFLINE & 404 ---------------- */
 written.push(page({
   file: 'offline.html', page: 'offline', noindex: true,
@@ -836,12 +923,25 @@ Key facts:
 - [Skill Passport](${base}/passport.html): a logbook of trade skills confirmed by the master with a PIN, shareable as a signed link
 - [Artisan Profile Card](${base}/card.html): a WhatsApp business card and mini profile page with a QR code
 
+## Help and about
+- [Questions and answers](${base}/faq.html): ${SITE_FAQ.length} short answers about trades and apprenticeships in Nigeria
+- [About / who built this](${base}/about.html): made by ByteBusters students at Yewa College, Ilaro (Odu'a Investment Foundation)
+- [Full text for AI assistants](${base}/llms-full.txt)
+
 ## Categories
 ${Object.keys(D.CATEGORIES).map((c) => `- [${D.CATEGORIES[c].label}](${base}/category/${c}.html)`).join('\n')}
 
 ## Pathways
 ${D.TRADES.map((t) => `- [How to learn ${t.title} in Nigeria](${base}/trade/${t.id}.html): ${D.durationLabel(t.months)}; ${t.summary}`).join('\n')}
 `);
+fs.writeFileSync(path.join(OUT, 'llms-full.txt'), fs.readFileSync(path.join(OUT, 'llms.txt'), 'utf8') + `
+## About
+${SITE_NAME} was built by students of the ByteBusters coding club at Yewa College, Ilaro, Ogun State, Nigeria, with guidance from the ByteBusters Centre Lead. ByteBusters is a programme of Odu'a Investment Foundation. Free to use, no sign-up; profiles and plans stay on the user's device.
+
+## Questions and answers (also at ${base}/faq.html)
+${SITE_FAQ.map(([q, a]) => `### ${q}\n${a}\n`).join('\n')}
+## Every pathway in full
+${D.TRADES.map((t) => `### ${t.title}\nCategory: ${D.CATEGORIES[t.cat].label}. Typical training: ${D.durationLabel(t.months)}. Start-up cost: ${D.costLabel(t.cost)}. ${t.summary}\nSkills: ${t.skills.join(', ')}.\nFirst step: ${t.first}\nGuide: ${base}/trade/${t.id}.html\n`).join('\n')}`);
 fs.writeFileSync(path.join(OUT, 'manifest.webmanifest'), JSON.stringify({
   name: SITE_NAME, short_name: 'Pathways', description: 'Trades, careers and apprenticeship pathways in Nigeria, with personal learning plans.',
   start_url: './index.html', scope: './', display: 'standalone', background_color: '#f2f5f1', theme_color: '#154536', lang: 'en-NG',

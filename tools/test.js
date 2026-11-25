@@ -116,15 +116,15 @@ global.fetch = async (url, opts) => {
   });
 
   console.log('SEO / AEO / GEO');
-  const pages = ['index.html', 'trades.html', 'careers.html', 'skills.html', 'planner.html', 'opportunities.html', 'category/index.html', 'tools.html', 'agreement.html', 'passport.html', 'card.html']
+  const pages = ['index.html', 'trades.html', 'careers.html', 'skills.html', 'planner.html', 'opportunities.html', 'category/index.html', 'tools.html', 'agreement.html', 'passport.html', 'card.html', 'faq.html', 'about.html']
     .concat(Object.keys(D.CATEGORIES).map((c) => `category/${c}.html`), D.TRADES.map((t) => `trade/${t.id}.html`));
   await ok(`${pages.length} pages: title, description, canonical, one h1, valid JSON-LD`, () => {
     pages.forEach((f) => {
       const h = fs.readFileSync(path.join(ROOT, f), 'utf8');
       const title = ((h.match(/<title>([^<]*)<\/title>/) || [])[1] || '').replace(/&amp;/g, '&');
-      assert.ok(title.length >= 10 && title.length <= 95, f + ' title ' + title.length);
+      assert.ok(title.replace(/&#39;|&quot;/g, 'x').length >= 10 && title.replace(/&#39;|&quot;/g, 'x').length <= 60, f + ' title ' + title.length);
       const desc = ((h.match(/<meta name="description" content="([^"]*)">/) || [])[1] || '').replace(/&amp;|&#39;|&quot;/g, 'x');
-      assert.ok(desc.length >= 50 && desc.length <= 175, f + ' description ' + desc.length);
+      assert.ok(desc.length >= 50 && desc.length <= 155, f + ' description ' + desc.length);
       assert.ok(/<link rel="canonical" href="https:\/\/apprentice-pathway-explorer\.vercel\.app\//.test(h), f + ' canonical');
       assert.strictEqual((h.match(/<h1[\s>]/g) || []).length, 1, f + ' one h1');
       [...h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].forEach((m) => JSON.parse(m[1]));

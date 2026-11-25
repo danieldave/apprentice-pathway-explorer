@@ -15,6 +15,11 @@ Key facts:
 - [Skill Passport](https://apprentice-pathway-explorer.vercel.app/passport.html): a logbook of trade skills confirmed by the master with a PIN, shareable as a signed link
 - [Artisan Profile Card](https://apprentice-pathway-explorer.vercel.app/card.html): a WhatsApp business card and mini profile page with a QR code
 
+## Help and about
+- [Questions and answers](https://apprentice-pathway-explorer.vercel.app/faq.html): 12 short answers about trades and apprenticeships in Nigeria
+- [About / who built this](https://apprentice-pathway-explorer.vercel.app/about.html): made by ByteBusters students at Yewa College, Ilaro (Odu'a Investment Foundation)
+- [Full text for AI assistants](https://apprentice-pathway-explorer.vercel.app/llms-full.txt)
+
 ## Categories
 - [Building & Construction](https://apprentice-pathway-explorer.vercel.app/category/construction.html)
 - [Electrical & Energy](https://apprentice-pathway-explorer.vercel.app/category/electrical.html)

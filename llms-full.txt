@@ -1,0 +1,774 @@
+# Apprentice Pathways Explorer
+
+> Apprentice Pathways Explorer is a free guide to 99 trades, careers and creative skills in Nigeria, built by students of the ByteBusters Coding Club, Yewa College, Ilaro (Odu'a Investment Foundation). For each pathway it gives the training time, skills, step-by-step path, certification and the first step to take, plus a career quiz, a personal learning-plan builder and an AI Trainer in 17 Nigerian languages.
+
+Key facts:
+- Most Nigerian artisans learn under a master (oga) and receive their "freedom" when ready; the Igba Boi system sets apprentices up in business after service.
+- Trade tests are graded III, II and I; NABTEB issues Modular Trade Certificates.
+- National programmes (checked October 2026): Skill-Up Artisans (SUPA) (Industrial Training Fund (ITF)); TVET Initiative (Federal Ministry of Education); 3 Million Technical Talent (3MTT) (Federal Ministry of Communications, Innovation & Digital Economy with NITDA); Vocational skills & open apprenticeship (National Directorate of Employment (NDE)); Trade Test (Grade III, II, I) (Federal Ministry of Labour and state examinations boards); Modular Trade Certificate (MTC) (NABTEB); Nigerian Skills Qualification (NSQ) (National Board for Technical Education (NBTE)). Government programmes never ask you to pay agents.
+- Agree an apprenticeship in writing (length, fee, hours, freedom terms) with a guardian present.
+
+## Tools
+- [Pathway Finder quiz and learning plan](https://apprentice-pathway-explorer.vercel.app/planner.html)
+- [Programmes, trade tests and help in every state](https://apprentice-pathway-explorer.vercel.app/opportunities.html)
+- [Apprenticeship Agreement Builder](https://apprentice-pathway-explorer.vercel.app/agreement.html): a fair written agreement between master and apprentice, with a fairness check
+- [Skill Passport](https://apprentice-pathway-explorer.vercel.app/passport.html): a logbook of trade skills confirmed by the master with a PIN, shareable as a signed link
+- [Artisan Profile Card](https://apprentice-pathway-explorer.vercel.app/card.html): a WhatsApp business card and mini profile page with a QR code
+
+## Help and about
+- [Questions and answers](https://apprentice-pathway-explorer.vercel.app/faq.html): 12 short answers about trades and apprenticeships in Nigeria
+- [About / who built this](https://apprentice-pathway-explorer.vercel.app/about.html): made by ByteBusters students at Yewa College, Ilaro (Odu'a Investment Foundation)
+- [Full text for AI assistants](https://apprentice-pathway-explorer.vercel.app/llms-full.txt)
+
+## Categories
+- [Building & Construction](https://apprentice-pathway-explorer.vercel.app/category/construction.html)
+- [Electrical & Energy](https://apprentice-pathway-explorer.vercel.app/category/electrical.html)
+- [Electronics & Devices](https://apprentice-pathway-explorer.vercel.app/category/electronics.html)
+- [Automotive & Transport](https://apprentice-pathway-explorer.vercel.app/category/auto.html)
+- [Metalwork & Fabrication](https://apprentice-pathway-explorer.vercel.app/category/metal.html)
+- [Woodwork & Furniture](https://apprentice-pathway-explorer.vercel.app/category/wood.html)
+- [Food & Hospitality](https://apprentice-pathway-explorer.vercel.app/category/food.html)
+- [Agriculture & Agro-processing](https://apprentice-pathway-explorer.vercel.app/category/agric.html)
+- [Fashion, Textiles & Leather](https://apprentice-pathway-explorer.vercel.app/category/fashion.html)
+- [Beauty & Personal Care](https://apprentice-pathway-explorer.vercel.app/category/beauty.html)
+- [Arts, Crafts & Heritage](https://apprentice-pathway-explorer.vercel.app/category/crafts.html)
+- [Creative Media & Design](https://apprentice-pathway-explorer.vercel.app/category/creative.html)
+- [ICT & Digital](https://apprentice-pathway-explorer.vercel.app/category/digital.html)
+- [Technical & Industrial](https://apprentice-pathway-explorer.vercel.app/category/technical.html)
+- [Business & Services](https://apprentice-pathway-explorer.vercel.app/category/business.html)
+
+## Pathways
+- [How to learn Bricklaying & Block Laying in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/bricklaying.html): 2–3 years; Build walls, fences, columns and foundations with blocks and mortar. Every house in Nigeria starts with a mason.
+- [How to learn Tiling & Floor Finishing in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/tiling.html): 6–12 months; Lay floor and wall tiles in homes, offices and shops with straight lines, clean cuts and level surfaces.
+- [How to learn POP Ceiling & Screeding in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/pop.html): 6–12 months; Create smooth POP walls, decorative ceilings and cornices that give buildings a modern finish.
+- [How to learn Painting & Decoration in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/painting.html): 6–12 months; Prepare and paint walls, ceilings and gates, and apply decorative finishes like textured and screeded paint.
+- [How to learn Plumbing & Pipe Fitting in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/plumbing.html): 1–2 years; Install pipes, tanks, pumps, toilets and water heaters, and fix leaks in homes and new buildings.
+- [How to learn Iron Bending (Steel Fixing) in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/iron-bending.html): 6–12 months; Cut, bend and tie reinforcement rods for columns, beams and slabs that hold buildings up.
+- [How to learn Aluminium & Glass Fabrication in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/aluminium.html): 1–2 years; Make and install aluminium windows, doors, shop fronts and glass partitions.
+- [How to learn Roofing & Site Carpentry in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/roofing.html): 1–2 years; Build roof trusses, fix long-span and stone-coated roofing sheets, and make formwork for concrete.
+- [How to learn Borehole Drilling & Water Systems in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/borehole.html): 1–2 years; Drill boreholes, install submersible pumps and set up water treatment for homes and communities.
+- [How to learn Heavy Equipment Operation in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/heavy-equipment.html): 6–12 months; Operate excavators, bulldozers and payloaders on road, mining and building projects.
+- [How to learn Interlocking Paving & Kerbs in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/paving.html): 3–6 months; Lay interlocking stones, kerbs and drains for compounds, estates and roads.
+- [How to learn Electrical Installation (House Wiring) in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/electrical.html): 2–3 years; Wire homes, shops and offices, install fittings and distribution boards, and find faults safely.
+- [How to learn Solar PV & Inverter Installation in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/solar.html): 6–12 months; Design and install solar panels, inverters and batteries for homes and businesses that need steady power.
+- [How to learn Refrigeration & Air-Conditioning (RAC) in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/rac.html): 1–2 years; Install and repair air conditioners, fridges, freezers and cold rooms.
+- [How to learn Generator Repair in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/generator.html): 1–2 years; Service and repair petrol and diesel generators, from small home sets to large standby units.
+- [How to learn Electric Motor Rewinding in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/rewinding.html): 1–2 years; Rewind and repair electric motors, pumps, fans and transformers instead of throwing them away.
+- [How to learn CCTV & Security Systems in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/cctv.html): 3–6 months; Install cameras, intercoms, electric fences and alarms for homes, estates and businesses.
+- [How to learn Satellite Dish & TV Installation in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/satellite.html): 1–3 months; Install and align satellite dishes, decoders and TV mounts for homes, hotels and shops.
+- [How to learn Phone Repair in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/phone-repair.html): 6–12 months; Replace screens, batteries and charging ports, and fix software and board faults on phones and tablets.
+- [How to learn Computer Hardware Repair in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/computer-repair.html): 6–12 months; Repair laptops and desktops, upgrade parts, install systems and recover data for homes, schools and offices.
+- [How to learn TV & Electronics Repair in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/electronics-repair.html): 1–2 years; Repair TVs, sound systems, amplifiers and decoders, from power supply faults to board repairs.
+- [How to learn Home Appliance Repair in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/appliance-repair.html): 6–12 months; Fix fans, blenders, irons, microwaves and washing machines that every household depends on.
+- [How to learn Auto Mechanic in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/auto-mechanic.html): 3–4 years; Diagnose and repair cars, from engines, gearboxes and brakes to computer-controlled systems.
+- [How to learn Auto Electrician in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/auto-electrician.html): 2–3 years; Fix vehicle wiring, batteries, starters, alternators, lights, AC and car electronics.
+- [How to learn Panel Beating & Spray Painting in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/panel-beating.html): 2–3 years; Repair dents and accident damage on vehicles, then spray and polish them to look new.
+- [How to learn Vulcanizing & Wheel Balancing in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/vulcanizing.html): 3–6 months; Repair punctures, fit tyres and balance wheels. A fast trade to learn with daily cash income.
+- [How to learn Motorcycle & Keke Repair in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/motorcycle.html): 1–2 years; Service and repair motorcycles and tricycles that move people and goods across Nigeria.
+- [How to learn Heavy-Duty Truck Mechanic in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/truck-mechanic.html): 3–4 years; Repair trucks, trailers and buses: diesel engines, air brakes, gearboxes and hydraulics.
+- [How to learn Professional Driving in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/driving.html): 1–3 months; Drive for companies, families, logistics firms and ride-hailing apps safely and professionally.
+- [How to learn Welding & Fabrication in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/welding.html): 2–3 years; Build gates, burglar-proof bars, tanks, trailers and steel structures by cutting and joining metal.
+- [How to learn Blacksmithing in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/blacksmith.html): 1–2 years; Forge farm tools, knives, hoes, cutlasses and metal parts by heating and hammering steel.
+- [How to learn Machining (Lathe & Milling) in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/machining.html): 2–3 years; Make and repair precise machine parts like shafts, bushings and gears on lathe and milling machines.
+- [How to learn Furniture Making & Cabinetry in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/furniture.html): 2–3 years; Make beds, wardrobes, kitchen cabinets, doors and office furniture that last for years.
+- [How to learn Upholstery in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/upholstery.html): 1–2 years; Make and re-cover sofas, chairs, headboards and car seats with foam, fabric and leather.
+- [How to learn Catering & Event Cooking in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/catering.html): 6–12 months; Cook Nigerian and continental dishes for parties, offices and events, in large quantities and on time.
+- [How to learn Baking & Confectionery in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/baking.html): 3–6 months; Bake bread, cakes, meat pies, doughnuts and pastries for homes, shops and events.
+- [How to learn Cake Making & Decoration in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/cake-design.html): 2–4 months; Design and decorate birthday, wedding and celebration cakes with buttercream and fondant.
+- [How to learn Small Chops & Pastry in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/small-chops.html): 1–2 months; Make puff-puff, samosa, spring rolls, chin-chin and party packs for events and offices.
+- [How to learn Zobo, Juice & Yoghurt Production in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/drinks.html): 1–3 months; Produce zobo, fresh juices, kunu and yoghurt in clean, branded bottles for homes, schools and events.
+- [How to learn Butchery & Meat Processing in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/butchery.html): 6–12 months; Cut, clean and package meat and poultry hygienically for markets, restaurants and supermarkets.
+- [How to learn Hotel & Hospitality Services in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/hospitality.html): 3–6 months; Work front desk, housekeeping, restaurant service and events in hotels, lounges and resorts.
+- [How to learn Poultry Farming in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/poultry.html): 3–6 months; Raise broilers and layers for meat and eggs, from day-old chicks to market.
+- [How to learn Fish Farming (Aquaculture) in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/fish-farming.html): 3–6 months; Raise catfish and tilapia in ponds and tanks for markets, restaurants and processors.
+- [How to learn Vegetable & Greenhouse Farming in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/vegetables.html): 3–6 months; Grow tomatoes, peppers, cucumbers and leafy vegetables in open fields and greenhouses all year round.
+- [How to learn Goat, Sheep & Pig Rearing in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/livestock.html): 3–6 months; Raise goats, sheep, pigs or rabbits for meat and breeding, with healthy housing and feeding.
+- [How to learn Snail Farming in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/snail-farming.html): 1–3 months; Raise giant African land snails in pens for meat and sale, with low start-up costs.
+- [How to learn Beekeeping in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/beekeeping.html): 3–6 months; Keep bees for honey and beeswax, and help farms with pollination.
+- [How to learn Cassava & Grain Processing in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/cassava.html): 1–3 months; Process cassava into garri, fufu and flour, and mill grains for food businesses and markets.
+- [How to learn Palm Oil Processing in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/palm-oil.html): 1–3 months; Process palm fruit into clean red oil and palm kernel products for homes and industry.
+- [How to learn Tractor Operation & Farm Mechanisation in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/tractor.html): 6–12 months; Operate and maintain tractors and farm machines for ploughing, planting and harvesting services.
+- [How to learn Tailoring (Native & Suits) in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/tailoring.html): 2–3 years; Sew agbada, kaftan, senator, buba and sokoto, and suits that fit perfectly.
+- [How to learn Fashion Design & Dressmaking in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/fashion-design.html): 2–3 years; Design and make dresses, aso-ebi styles and ready-to-wear collections with your own label.
+- [How to learn Adire & Tie-Dye in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/adire.html): 2–6 months; Create traditional and modern dyed fabrics using tie, stitch and wax-resist methods.
+- [How to learn Aso-Oke Weaving in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/aso-oke.html): 1–2 years; Weave aso-oke on traditional and broad looms for weddings, chieftaincy and festive wear.
+- [How to learn Shoemaking & Leatherwork in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/shoemaking.html): 1–2 years; Make shoes, sandals, belts and leather goods by hand and with machines.
+- [How to learn Bag Making in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/bag-making.html): 3–6 months; Design and sew handbags, school bags, totes and purses from leather, fabric and Ankara.
+- [How to learn Embroidery & Monogramming in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/embroidery.html): 3–6 months; Add machine and hand embroidery to kaftans, uniforms, caps and corporate wear.
+- [How to learn Laundry & Dry Cleaning in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/laundry.html): 1–3 months; Wash, dry-clean, iron and deliver clothes for busy homes, students and hotels.
+- [How to learn Hairdressing & Braiding in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/hairdressing.html): 1–2 years; Braid, weave, relax, treat and style hair for everyday clients, brides and events.
+- [How to learn Barbing in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/barbing.html): 3–12 months; Cut, fade, line up and groom hair and beards with clean, modern styles.
+- [How to learn Makeup Artistry in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/makeup.html): 3–6 months; Do bridal, event and photo-shoot makeup that suits every skin tone and lasts all day.
+- [How to learn Gele & Head-tie Styling in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/gele.html): 1–2 months; Tie stunning gele and head-ties for weddings, owambe parties and photo shoots, and make auto-gele.
+- [How to learn Nail Technology in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/nails.html): 1–3 months; Do manicures, pedicures, acrylics, gel polish and nail art in salons or as a mobile service.
+- [How to learn Wig Making & Revamping in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/wig-making.html): 1–3 months; Make, customise and revamp wigs, and install frontals and closures for clients.
+- [How to learn Soap, Cream & Cosmetics Production in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/cosmetics.html): 1–3 months; Make liquid soap, bar soap, body creams, shea butter blends and hair products safely.
+- [How to learn Spa & Massage Therapy in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/spa.html): 3–6 months; Offer massages, facials and body treatments in spas, hotels and gyms.
+- [How to learn Pottery & Ceramics in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/pottery.html): 1–2 years; Shape clay into pots, vases and decor on the wheel or by hand, then fire and glaze them.
+- [How to learn Wood Carving & Sculpture in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/wood-carving.html): 2–3 years; Carve masks, figures, doors, panels and decor from wood for homes, hotels and collectors.
+- [How to learn Bronze & Brass Casting in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/bronze-casting.html): 2–4 years; Cast sculptures, plaques and decor in bronze and brass using the lost-wax method.
+- [How to learn Cane & Rattan Weaving in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/cane-weaving.html): 6–12 months; Weave baskets, chairs, lampshades and furniture from cane, rattan and raffia.
+- [How to learn Calabash Carving & Decoration in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/calabash.html): 3–6 months; Carve and decorate calabashes into bowls, instruments, lamps and souvenirs.
+- [How to learn Goldsmithing & Jewellery in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/jewellery.html): 2–3 years; Make and repair rings, chains and earrings in gold, silver and brass.
+- [How to learn Bead Making & Bead Jewellery in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/beads.html): 1–3 months; Make bead necklaces, bracelets, bags and bridal sets for weddings and fashion.
+- [How to learn Graphic Design in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/graphic-design.html): 6–12 months; Design logos, flyers, social posts and packaging that make brands look professional.
+- [How to learn Photography in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/photography.html): 6–12 months; Capture weddings, events, products and portraits, and edit them into photos people pay for.
+- [How to learn Videography & Video Editing in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/videography.html): 6–12 months; Shoot and edit music videos, adverts, events and YouTube content.
+- [How to learn Music Production & Sound Engineering in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/music-production.html): 1–2 years; Make beats, record artists, and mix and master songs in a studio.
+- [How to learn DJing & Event Sound in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/dj.html): 3–6 months; Play music and run sound for parties, weddings, clubs and radio.
+- [How to learn Content Creation in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/content-creation.html): 3–6 months; Plan, film and post content that grows audiences for yourself or brands.
+- [How to learn Animation & Motion Graphics in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/animation.html): 1–2 years; Create 2D and 3D animations, explainer videos and motion graphics for brands and films.
+- [How to learn Fine Art & Portrait Painting in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/fine-art.html): 1–3 years; Paint and draw portraits, murals and artworks for clients, galleries and buildings.
+- [How to learn Event Decoration & Planning in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/event-decor.html): 3–6 months; Decorate and plan weddings, birthdays and corporate events with balloons, flowers, drapes and lighting.
+- [How to learn Interior Decoration in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/interior-decor.html): 6–12 months; Style homes, offices and shops with colour, furniture, lighting and curtains.
+- [How to learn Printing & Branding in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/printing.html): 6–12 months; Print T-shirts, banners, stickers, mugs and signs with screen, heat-press and large-format printing.
+- [How to learn Software Development in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/software-dev.html): 9 months – 1.5 years; Build websites, mobile apps and business tools. Learn by shipping real projects under a senior developer.
+- [How to learn Web Design & WordPress in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/web-design.html): 3–6 months; Design and launch websites for small businesses, churches, schools and NGOs.
+- [How to learn Data Analysis in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/data-analysis.html): 6–9 months; Turn sales records, surveys and spreadsheets into clear answers that help businesses decide.
+- [How to learn Cybersecurity in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/cybersecurity.html): 1–1.5 years; Protect people and businesses from scams, hacking and data theft by finding weak spots first.
+- [How to learn IT Support & Networking in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/it-support.html): 9–12 months; Set up and support computers, printers, Wi-Fi and office networks for schools, offices and shops.
+- [How to learn Digital Marketing in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/digital-marketing.html): 3–6 months; Help businesses find customers online through social media, ads, email and good writing.
+- [How to learn UI/UX Design in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/ui-ux.html): 6–9 months; Design apps and websites that are easy and pleasant to use, from research to clickable prototypes.
+- [How to learn Draughtsmanship & CAD in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/draughtsmanship.html): 1–2 years; Draw building plans and engineering drawings by hand and with AutoCAD for architects and engineers.
+- [How to learn Land Survey Assistant in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/survey-assistant.html): 1–2 years; Assist surveyors with measurements, beacons and site plans on land and construction projects.
+- [How to learn Laboratory & Food Quality Control in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/lab-quality.html): 6–12 months; Test and inspect food, water and products in factories and labs so they are safe and consistent.
+- [How to learn Process Plant Operator (Oil & Gas) in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/process-operator.html): 2–3 years; Operate and monitor pumps, valves and processing units in oil, gas and manufacturing plants.
+- [How to learn Telecom Mast Technician in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/telecom.html): 6–12 months; Install and maintain telecom masts, antennas, fibre and power systems that keep networks on.
+- [How to learn Bookkeeping & Small Business Accounts in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/bookkeeping.html): 3–6 months; Keep sales, expenses and stock records for shops and small businesses so they know if they are making profit.
+- [How to learn Logistics & Dispatch Operations in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/logistics.html): 1–3 months; Run deliveries for online shops, restaurants and companies: routes, riders, packages and payments.
+- [How to learn POS & Mobile Money Agent in Nigeria](https://apprentice-pathway-explorer.vercel.app/trade/pos-agent.html): 1–2 months; Run a POS and mobile money point for cash withdrawals, transfers and bill payments in your community.
+
+## About
+Apprentice Pathways Explorer was built by students of the ByteBusters coding club at Yewa College, Ilaro, Ogun State, Nigeria, with guidance from the ByteBusters Centre Lead. ByteBusters is a programme of Odu'a Investment Foundation. Free to use, no sign-up; profiles and plans stay on the user's device.
+
+## Questions and answers (also at https://apprentice-pathway-explorer.vercel.app/faq.html)
+### How do I choose a trade to learn in Nigeria?
+Start with what you enjoy (working with your hands, people, machines, food, design or computers), how long you can train and how much you can spend to start. Take the free Pathway Finder quiz: it suggests trades that match your answers, then you can open each one to see the training time, skills and first step.
+
+### How long does an apprenticeship take in Nigeria?
+It depends on the trade and the master. Short skills can take about a month, while trades such as welding, electrical installation or auto mechanics often take one to three years or more. Every trade page shows a typical range.
+
+### Which skills can I learn in about a month?
+Some short skills can start bringing in money quickly, for example Satellite Dish & TV Installation, Professional Driving, Small Chops & Pastry, Zobo, Juice & Yoghurt Production, Snail Farming, Cassava & Grain Processing. You still need practice after the course to get good.
+
+### How much does it cost to learn a trade?
+Costs differ from town to town and master to master. Some masters charge a training fee, some ask for tools or a freedom ceremony, and some government programmes are free. Ask about every cost at the start and write it down in an agreement.
+
+### What does "freedom" mean in an apprenticeship?
+Freedom (sometimes called settlement) is when your master says you are ready to work on your own, often with a small ceremony. Agree before you start what you will receive at freedom, such as a letter of completion or starter tools.
+
+### What is the Igba Boi apprenticeship system?
+Igba Boi (or Igba Odibo) is a traditional Igbo business apprenticeship. A young person serves and learns from a trader or business owner for some years, and at the end the master helps set them up in their own business.
+
+### Can I get a certificate for my trade in Nigeria?
+Yes. Trade tests are graded III, II and I, NABTEB offers Modular Trade Certificates, and the Nigerian Skills Qualification (NSQ) is overseen by the NBTE. A certificate can help you get jobs, contracts and loans.
+
+### Are there free government skills programmes?
+There are national programmes such as Skill-Up Artisans (SUPA) (Industrial Training Fund (ITF)), TVET Initiative (Federal Ministry of Education), 3 Million Technical Talent (3MTT) (Federal Ministry of Communications, Innovation & Digital Economy with NITDA), Vocational skills & open apprenticeship (National Directorate of Employment (NDE)). Always check details on the official website. Real government programmes never ask you to pay an agent.
+
+### What should I ask a master before I start?
+Ask how long training takes, what it costs, the working hours, what you will learn each stage, whether you will take a trade test and what happens at freedom. Our "Ask a Master" card lists 10 questions you can print or keep on your phone.
+
+### Should I sign an agreement with my master?
+Yes. A simple written agreement, signed in front of a parent, guardian or witness, protects both you and your master. Our free agreement builder helps you write one and checks that it is fair. It is not legal advice.
+
+### Is Apprentice Pathways Explorer free? Does it save my details?
+Yes, it is free and you do not need to sign up. Your profile, plans and progress are saved on your own phone or computer, not on our server.
+
+### Who built Apprentice Pathways Explorer?
+Students of the ByteBusters coding club at Yewa College, Ilaro, Ogun State, built it. ByteBusters is a programme of Odu'a Investment Foundation.
+
+## Every pathway in full
+### Bricklaying & Block Laying
+Category: Building & Construction. Typical training: 2–3 years. Start-up cost: Low start-up cost. Build walls, fences, columns and foundations with blocks and mortar. Every house in Nigeria starts with a mason.
+Skills: Setting out and levelling with line and spirit level, Mixing mortar to the right ratio, Laying and bonding blocks, Reading simple building plans, Estimating blocks, sand and cement.
+First step: Visit a building site near you and ask the mason in charge if you can assist for one week: carry blocks, mix mortar and watch how corners are set.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/bricklaying.html
+
+### Tiling & Floor Finishing
+Category: Building & Construction. Typical training: 6–12 months. Start-up cost: Low start-up cost. Lay floor and wall tiles in homes, offices and shops with straight lines, clean cuts and level surfaces.
+Skills: Setting out and levelling floors, Cutting tiles with hand and electric cutters, Mixing and spreading tile adhesive, Grouting and finishing, Estimating tiles per square metre.
+First step: Ask a tiler you trust if you can follow them to one job this week. Watch how they set out the first line before laying any tile.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/tiling.html
+
+### POP Ceiling & Screeding
+Category: Building & Construction. Typical training: 6–12 months. Start-up cost: Low start-up cost. Create smooth POP walls, decorative ceilings and cornices that give buildings a modern finish.
+Skills: Mixing POP to the right consistency, Screeding and skimming walls, Casting and fixing ceiling boards, Making cornices and designs, Working safely on scaffolds.
+First step: Find a POP installer working on a site near you and offer to help mix and carry for a week, so you see a ceiling go up from start to finish.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/pop.html
+
+### Painting & Decoration
+Category: Building & Construction. Typical training: 6–12 months. Start-up cost: Low start-up cost. Prepare and paint walls, ceilings and gates, and apply decorative finishes like textured and screeded paint.
+Skills: Surface preparation and filling, Using brush, roller and spray, Colour mixing and matching, Decorative and textured finishes, Estimating paint for a building.
+First step: Practise on a wall at home with a roller and a small tin of paint, then ask a painter to check your work and show you how to fix the marks.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/painting.html
+
+### Plumbing & Pipe Fitting
+Category: Building & Construction. Typical training: 1–2 years. Start-up cost: Medium start-up cost. Install pipes, tanks, pumps, toilets and water heaters, and fix leaks in homes and new buildings.
+Skills: Cutting and joining PVC and PPR pipes, Fitting sanitary wares, Installing pumps and overhead tanks, Leak detection and repair, Reading plumbing layouts.
+First step: Learn the names of 20 common plumbing fittings at a building materials shop, then ask a plumber to take you along to a repair job.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/plumbing.html
+
+### Iron Bending (Steel Fixing)
+Category: Building & Construction. Typical training: 6–12 months. Start-up cost: Low start-up cost. Cut, bend and tie reinforcement rods for columns, beams and slabs that hold buildings up.
+Skills: Reading structural drawings, Cutting and bending rods, Tying stirrups and mesh, Placing spacers and cover, Estimating rods and binding wire.
+First step: Visit a site where a slab is being prepared and ask the iron bender in charge to let you help tie stirrups for a few days.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/iron-bending.html
+
+### Aluminium & Glass Fabrication
+Category: Building & Construction. Typical training: 1–2 years. Start-up cost: Medium start-up cost. Make and install aluminium windows, doors, shop fronts and glass partitions.
+Skills: Measuring openings accurately, Cutting and joining aluminium profiles, Glass handling and fixing, Installing windows and doors, Costing and quoting jobs.
+First step: Spend a day at an aluminium workshop watching how one window is measured, cut, assembled and glazed.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/aluminium.html
+
+### Roofing & Site Carpentry
+Category: Building & Construction. Typical training: 1–2 years. Start-up cost: Low start-up cost. Build roof trusses, fix long-span and stone-coated roofing sheets, and make formwork for concrete.
+Skills: Roof truss setting out, Fixing roofing sheets and flashing, Formwork for columns and slabs, Working safely at height, Estimating timber and sheets.
+First step: Ask a site carpenter if you can assist on a roofing job this month. Watch how the trusses are measured and lifted.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/roofing.html
+
+### Borehole Drilling & Water Systems
+Category: Building & Construction. Typical training: 1–2 years. Start-up cost: High start-up cost. Drill boreholes, install submersible pumps and set up water treatment for homes and communities.
+Skills: Rig operation and safety, Casing and gravel packing, Pump installation, Basic water treatment, Customer and community relations.
+First step: Contact a borehole drilling company near you and ask to join a crew as a helper on their next job.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/borehole.html
+
+### Heavy Equipment Operation
+Category: Building & Construction. Typical training: 6–12 months. Start-up cost: High start-up cost. Operate excavators, bulldozers and payloaders on road, mining and building projects.
+Skills: Pre-start equipment checks, Safe machine control, Digging, loading and grading, Site signals and teamwork, Basic machine maintenance.
+First step: Look for an accredited heavy-equipment training school or a construction firm that trains operators, and ask about their next intake.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/heavy-equipment.html
+
+### Interlocking Paving & Kerbs
+Category: Building & Construction. Typical training: 3–6 months. Start-up cost: Low start-up cost. Lay interlocking stones, kerbs and drains for compounds, estates and roads.
+Skills: Ground preparation and compaction, Setting levels and falls, Laying patterns, Kerb and drain installation, Costing per square metre.
+First step: Find an estate or compound being paved near you and ask the contractor if you can work as a helper for a week.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/paving.html
+
+### Electrical Installation (House Wiring)
+Category: Electrical & Energy. Typical training: 2–3 years. Start-up cost: Medium start-up cost. Wire homes, shops and offices, install fittings and distribution boards, and find faults safely.
+Skills: Conduit and surface wiring, Installing sockets, switches and fittings, Distribution boards and breakers, Fault finding with a multimeter, Earthing and electrical safety.
+First step: Buy or borrow a multimeter and learn to measure voltage and continuity safely, then ask an electrician to let you assist on a house wiring job.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/electrical.html
+
+### Solar PV & Inverter Installation
+Category: Electrical & Energy. Typical training: 6–12 months. Start-up cost: Medium start-up cost. Design and install solar panels, inverters and batteries for homes and businesses that need steady power.
+Skills: Load calculation and system sizing, Mounting panels safely, Inverter and battery wiring, Protection, earthing and cabling, Maintenance and troubleshooting.
+First step: List every appliance in your home with its wattage and hours of use. That is a load audit, the first thing every solar installer does.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/solar.html
+
+### Refrigeration & Air-Conditioning (RAC)
+Category: Electrical & Energy. Typical training: 1–2 years. Start-up cost: Medium start-up cost. Install and repair air conditioners, fridges, freezers and cold rooms.
+Skills: Refrigeration cycle basics, Installing split units, Gas charging and leak testing, Electrical controls and compressors, Servicing and cleaning.
+First step: Ask an AC technician to let you follow them on a servicing job, and learn the names of the main parts of a split unit.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/rac.html
+
+### Generator Repair
+Category: Electrical & Energy. Typical training: 1–2 years. Start-up cost: Low start-up cost. Service and repair petrol and diesel generators, from small home sets to large standby units.
+Skills: Engine servicing, Carburettor and fuel system repair, Alternator and AVR faults, Starting system repair, Customer service.
+First step: Spend a week at a generator repairer’s shop and learn to strip and clean a carburettor.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/generator.html
+
+### Electric Motor Rewinding
+Category: Electrical & Energy. Typical training: 1–2 years. Start-up cost: Low start-up cost. Rewind and repair electric motors, pumps, fans and transformers instead of throwing them away.
+Skills: Motor and coil theory, Stripping and recording windings, Rewinding and insulating coils, Testing and varnishing, Bearing replacement.
+First step: Find a rewinder near a market or industrial area and ask to watch them strip and rewind one pumping machine.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/rewinding.html
+
+### CCTV & Security Systems
+Category: Electrical & Energy. Typical training: 3–6 months. Start-up cost: Medium start-up cost. Install cameras, intercoms, electric fences and alarms for homes, estates and businesses.
+Skills: Camera types and placement, Cabling and power supply, DVR/NVR setup, Phone viewing and remote access, Electric fence and alarm installation.
+First step: Set up a cheap Wi-Fi camera at home and get it working on your phone. Then ask an installer to take you to a site.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/cctv.html
+
+### Satellite Dish & TV Installation
+Category: Electrical & Energy. Typical training: 1–3 months. Start-up cost: Low start-up cost. Install and align satellite dishes, decoders and TV mounts for homes, hotels and shops.
+Skills: Dish assembly and mounting, Signal alignment, Decoder setup, Wall-mounting TVs, Cable routing.
+First step: Ask a dish installer if you can carry the ladder and tools for a week while you learn how they find the signal.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/satellite.html
+
+### Phone Repair
+Category: Electronics & Devices. Typical training: 6–12 months. Start-up cost: Medium start-up cost. Replace screens, batteries and charging ports, and fix software and board faults on phones and tablets.
+Skills: Opening devices safely, Screen, battery and port replacement, Soldering and micro-soldering, Software flashing and unlocking legally, Customer service at the counter.
+First step: Get an old broken phone, open it carefully with the right tools, and learn the name of every part inside.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/phone-repair.html
+
+### Computer Hardware Repair
+Category: Electronics & Devices. Typical training: 6–12 months. Start-up cost: Medium start-up cost. Repair laptops and desktops, upgrade parts, install systems and recover data for homes, schools and offices.
+Skills: Assembling and upgrading PCs, Laptop screen and keyboard replacement, Operating system installation, Data backup and recovery, Diagnosing power and board faults.
+First step: Open an old desktop computer, name every part, put it back together and make it boot.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/computer-repair.html
+
+### TV & Electronics Repair
+Category: Electronics & Devices. Typical training: 1–2 years. Start-up cost: Low start-up cost. Repair TVs, sound systems, amplifiers and decoders, from power supply faults to board repairs.
+Skills: Reading circuit diagrams, Using a multimeter, Soldering and component replacement, Power supply repair, Backlight and panel faults.
+First step: Learn to identify resistors, capacitors and diodes on an old circuit board, then test them with a multimeter.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/electronics-repair.html
+
+### Home Appliance Repair
+Category: Electronics & Devices. Typical training: 6–12 months. Start-up cost: Low start-up cost. Fix fans, blenders, irons, microwaves and washing machines that every household depends on.
+Skills: Electrical safety, Motor and switch repair, Heating element repair, Spare parts sourcing, Fair pricing for repairs.
+First step: Take apart a broken standing fan, find out why it stopped, and ask a repairer to check your answer.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/appliance-repair.html
+
+### Auto Mechanic
+Category: Automotive & Transport. Typical training: 3–4 years. Start-up cost: Medium start-up cost. Diagnose and repair cars, from engines, gearboxes and brakes to computer-controlled systems.
+Skills: Engine servicing and overhaul, Brakes, suspension and steering, Computer diagnostics (OBD scanner), Gearbox and clutch repair, Honest customer communication.
+First step: Visit two mechanic workshops, watch for a full day at each, and choose the master who explains what they are doing.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/auto-mechanic.html
+
+### Auto Electrician
+Category: Automotive & Transport. Typical training: 2–3 years. Start-up cost: Medium start-up cost. Fix vehicle wiring, batteries, starters, alternators, lights, AC and car electronics.
+Skills: Reading vehicle wiring diagrams, Battery, starter and alternator repair, Lighting and dashboard faults, Using diagnostic scanners, Car AC electrical systems.
+First step: Learn to test a car battery and alternator with a multimeter, then ask an auto electrician to show you a starter repair.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/auto-electrician.html
+
+### Panel Beating & Spray Painting
+Category: Automotive & Transport. Typical training: 2–3 years. Start-up cost: Medium start-up cost. Repair dents and accident damage on vehicles, then spray and polish them to look new.
+Skills: Dent removal and body filling, Welding body panels, Surface preparation and masking, Colour mixing and spraying, Buffing and polishing.
+First step: Spend a week at a panel beater’s workshop and learn how filler is mixed, applied and sanded smooth.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/panel-beating.html
+
+### Vulcanizing & Wheel Balancing
+Category: Automotive & Transport. Typical training: 3–6 months. Start-up cost: Low start-up cost. Repair punctures, fit tyres and balance wheels. A fast trade to learn with daily cash income.
+Skills: Puncture repair and patching, Tyre fitting, Wheel balancing, Tyre pressure and safety checks, Compressor care.
+First step: Stand with a vulcanizer for a busy morning and count how many jobs come in. That tells you how quickly you can earn.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/vulcanizing.html
+
+### Motorcycle & Keke Repair
+Category: Automotive & Transport. Typical training: 1–2 years. Start-up cost: Low start-up cost. Service and repair motorcycles and tricycles that move people and goods across Nigeria.
+Skills: Engine servicing, Clutch, chain and gear repair, Carburettor tuning, Electrical and lighting faults, Brake repair.
+First step: Visit a keke or okada park, find the mechanic everyone uses, and ask to learn under them.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/motorcycle.html
+
+### Heavy-Duty Truck Mechanic
+Category: Automotive & Transport. Typical training: 3–4 years. Start-up cost: Medium start-up cost. Repair trucks, trailers and buses: diesel engines, air brakes, gearboxes and hydraulics.
+Skills: Diesel engine repair, Air brake systems, Heavy gearbox and differential, Hydraulics, Workshop safety with heavy loads.
+First step: Visit a truck park or haulage company workshop and ask the head mechanic if they take apprentices.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/truck-mechanic.html
+
+### Professional Driving
+Category: Automotive & Transport. Typical training: 1–3 months. Start-up cost: Low start-up cost. Drive for companies, families, logistics firms and ride-hailing apps safely and professionally.
+Skills: Defensive driving, Road signs and traffic rules, Basic vehicle checks, Map and route planning, Customer care.
+First step: Find an FRSC-accredited driving school near you and ask for their course length, fees and schedule.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/driving.html
+
+### Welding & Fabrication
+Category: Metalwork & Fabrication. Typical training: 2–3 years. Start-up cost: Medium start-up cost. Build gates, burglar-proof bars, tanks, trailers and steel structures by cutting and joining metal.
+Skills: Arc (stick) welding, Gas cutting and welding, Reading fabrication drawings, Grinding and finishing, Workshop safety.
+First step: Buy a welding mask and gloves first. Then ask a welder to let you practise straight beads on scrap metal at the end of each day.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/welding.html
+
+### Blacksmithing
+Category: Metalwork & Fabrication. Typical training: 1–2 years. Start-up cost: Low start-up cost. Forge farm tools, knives, hoes, cutlasses and metal parts by heating and hammering steel.
+Skills: Fire and forge control, Hammering and shaping, Heat treatment, Sharpening and finishing, Making and repairing tools.
+First step: Visit a local blacksmith’s forge and watch a cutlass being made from start to finish.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/blacksmith.html
+
+### Machining (Lathe & Milling)
+Category: Metalwork & Fabrication. Typical training: 2–3 years. Start-up cost: High start-up cost. Make and repair precise machine parts like shafts, bushings and gears on lathe and milling machines.
+Skills: Lathe operation, Milling and drilling, Precision measuring (vernier, micrometer), Reading engineering drawings, Machine maintenance.
+First step: Learn to read a vernier caliper accurately, then visit a machine shop and ask to watch a shaft being turned.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/machining.html
+
+### Furniture Making & Cabinetry
+Category: Woodwork & Furniture. Typical training: 2–3 years. Start-up cost: Medium start-up cost. Make beds, wardrobes, kitchen cabinets, doors and office furniture that last for years.
+Skills: Measuring and marking out, Joinery and assembly, Using power tools safely, Finishing, spraying and polishing, Design and costing.
+First step: Make a small stool with hand tools. It teaches measuring, cutting and joining in one project.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/furniture.html
+
+### Upholstery
+Category: Woodwork & Furniture. Typical training: 1–2 years. Start-up cost: Low start-up cost. Make and re-cover sofas, chairs, headboards and car seats with foam, fabric and leather.
+Skills: Frame repair, Foam cutting and shaping, Fabric cutting and stapling, Sewing covers, Button and tufting work.
+First step: Re-cover an old dining chair seat at home with new foam and fabric.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/upholstery.html
+
+### Catering & Event Cooking
+Category: Food & Hospitality. Typical training: 6–12 months. Start-up cost: Medium start-up cost. Cook Nigerian and continental dishes for parties, offices and events, in large quantities and on time.
+Skills: Food hygiene and safety, Bulk cooking (jollof, fried rice, soups), Menu planning and costing, Kitchen organisation, Event service.
+First step: Cook one dish for 20 people with a caterer you know, and write down every ingredient and its cost.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/catering.html
+
+### Baking & Confectionery
+Category: Food & Hospitality. Typical training: 3–6 months. Start-up cost: Medium start-up cost. Bake bread, cakes, meat pies, doughnuts and pastries for homes, shops and events.
+Skills: Accurate measuring, Bread and dough making, Pastry and pies, Oven control, Packaging and pricing.
+First step: Bake one simple cake at home using exact measurements, and note what went right and wrong.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/baking.html
+
+### Cake Making & Decoration
+Category: Food & Hospitality. Typical training: 2–4 months. Start-up cost: Medium start-up cost. Design and decorate birthday, wedding and celebration cakes with buttercream and fondant.
+Skills: Cake baking and levelling, Buttercream piping, Fondant covering and modelling, Tiered cake structure, Pricing and delivery.
+First step: Practise piping 10 different patterns on a plate with buttercream before you decorate your first cake.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/cake-design.html
+
+### Small Chops & Pastry
+Category: Food & Hospitality. Typical training: 1–2 months. Start-up cost: Low start-up cost. Make puff-puff, samosa, spring rolls, chin-chin and party packs for events and offices.
+Skills: Dough and batter making, Safe deep frying, Fillings and spices, Packing party trays, Pricing per pack.
+First step: Make one batch of puff-puff this week, then sell or share it and ask for honest feedback.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/small-chops.html
+
+### Zobo, Juice & Yoghurt Production
+Category: Food & Hospitality. Typical training: 1–3 months. Start-up cost: Low start-up cost. Produce zobo, fresh juices, kunu and yoghurt in clean, branded bottles for homes, schools and events.
+Skills: Hygiene and sterilisation, Recipes and consistency, Bottling and labelling, Storage and shelf life, NAFDAC registration steps.
+First step: Make one batch of zobo and keep a small notebook of quantities, time and cost per bottle.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/drinks.html
+
+### Butchery & Meat Processing
+Category: Food & Hospitality. Typical training: 6–12 months. Start-up cost: Medium start-up cost. Cut, clean and package meat and poultry hygienically for markets, restaurants and supermarkets.
+Skills: Knife skills and safety, Cuts of beef, goat and chicken, Hygiene and cold storage, Packaging and weighing, Customer service.
+First step: Ask a butcher at your local market if you can assist on busy days and learn how each cut is made.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/butchery.html
+
+### Hotel & Hospitality Services
+Category: Food & Hospitality. Typical training: 3–6 months. Start-up cost: Low start-up cost. Work front desk, housekeeping, restaurant service and events in hotels, lounges and resorts.
+Skills: Guest service and etiquette, Housekeeping standards, Restaurant and bar service, Front-desk systems, Handling complaints calmly.
+First step: Ask a hotel near you about trainee or casual staff roles, and practise greeting and serving guests politely.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/hospitality.html
+
+### Poultry Farming
+Category: Agriculture & Agro-processing. Typical training: 3–6 months. Start-up cost: Medium start-up cost. Raise broilers and layers for meat and eggs, from day-old chicks to market.
+Skills: Brooding day-old chicks, Feeding and water management, Vaccination schedules, Disease prevention and biosecurity, Record keeping and sales.
+First step: Work on an existing poultry farm for one full batch cycle before you buy your own birds.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/poultry.html
+
+### Fish Farming (Aquaculture)
+Category: Agriculture & Agro-processing. Typical training: 3–6 months. Start-up cost: Medium start-up cost. Raise catfish and tilapia in ponds and tanks for markets, restaurants and processors.
+Skills: Pond and tank setup, Water quality management, Feeding and sorting, Harvesting and smoking, Record keeping.
+First step: Visit a catfish farm and ask how they change water, feed and sort their fish.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/fish-farming.html
+
+### Vegetable & Greenhouse Farming
+Category: Agriculture & Agro-processing. Typical training: 3–6 months. Start-up cost: Low start-up cost. Grow tomatoes, peppers, cucumbers and leafy vegetables in open fields and greenhouses all year round.
+Skills: Nursery and transplanting, Drip irrigation, Soil and fertiliser management, Pest and disease control, Harvesting and market links.
+First step: Plant a small bed of ugwu or tomatoes at home and keep a weekly growth diary.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/vegetables.html
+
+### Goat, Sheep & Pig Rearing
+Category: Agriculture & Agro-processing. Typical training: 3–6 months. Start-up cost: Medium start-up cost. Raise goats, sheep, pigs or rabbits for meat and breeding, with healthy housing and feeding.
+Skills: Housing and hygiene, Feeding and forage, Breeding management, Common diseases and vet care, Selling at markets and festivals.
+First step: Spend two weeks on a livestock farm learning daily feeding and cleaning routines.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/livestock.html
+
+### Snail Farming
+Category: Agriculture & Agro-processing. Typical training: 1–3 months. Start-up cost: Low start-up cost. Raise giant African land snails in pens for meat and sale, with low start-up costs.
+Skills: Pen construction, Soil and humidity control, Feeding, Breeding and egg care, Harvesting and sales.
+First step: Build one small wooden snail pen and stock it with a few healthy snails to learn their routine.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/snail-farming.html
+
+### Beekeeping
+Category: Agriculture & Agro-processing. Typical training: 3–6 months. Start-up cost: Low start-up cost. Keep bees for honey and beeswax, and help farms with pollination.
+Skills: Hive building and siting, Safe hive inspection, Harvesting honey, Processing and bottling, Selling honey and wax.
+First step: Join a beekeeper on a harvest day, wearing full protective gear.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/beekeeping.html
+
+### Cassava & Grain Processing
+Category: Agriculture & Agro-processing. Typical training: 1–3 months. Start-up cost: Medium start-up cost. Process cassava into garri, fufu and flour, and mill grains for food businesses and markets.
+Skills: Peeling, grating and pressing, Frying garri evenly, Machine operation and safety, Hygiene and packaging, Market pricing.
+First step: Spend a week at a garri processing centre and learn each stage from peeling to frying.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/cassava.html
+
+### Palm Oil Processing
+Category: Agriculture & Agro-processing. Typical training: 1–3 months. Start-up cost: Medium start-up cost. Process palm fruit into clean red oil and palm kernel products for homes and industry.
+Skills: Fruit sorting and boiling, Digester and press operation, Oil clarification, Storage and quality, Bulk sales.
+First step: Visit a small palm oil mill in harvest season and watch a full processing day.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/palm-oil.html
+
+### Tractor Operation & Farm Mechanisation
+Category: Agriculture & Agro-processing. Typical training: 6–12 months. Start-up cost: High start-up cost. Operate and maintain tractors and farm machines for ploughing, planting and harvesting services.
+Skills: Tractor controls and safety, Ploughing and harrowing, Implement hitching, Daily maintenance, Running hire services.
+First step: Contact your state Agricultural Development Programme (ADP) or a farm mechanisation centre about operator training.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/tractor.html
+
+### Tailoring (Native & Suits)
+Category: Fashion, Textiles & Leather. Typical training: 2–3 years. Start-up cost: Low start-up cost. Sew agbada, kaftan, senator, buba and sokoto, and suits that fit perfectly.
+Skills: Taking accurate measurements, Pattern drafting and cutting, Machine and hand sewing, Embroidery placement, Customer fittings.
+First step: Learn to take 10 body measurements correctly on a family member, and practise straight lines on a sewing machine.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/tailoring.html
+
+### Fashion Design & Dressmaking
+Category: Fashion, Textiles & Leather. Typical training: 2–3 years. Start-up cost: Medium start-up cost. Design and make dresses, aso-ebi styles and ready-to-wear collections with your own label.
+Skills: Fashion illustration, Pattern drafting, Draping and fitting, Finishing and quality, Branding and social media sales.
+First step: Sketch five outfits you would love to make, then ask a fashion designer which one a beginner could sew first.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/fashion-design.html
+
+### Adire & Tie-Dye
+Category: Fashion, Textiles & Leather. Typical training: 2–6 months. Start-up cost: Low start-up cost. Create traditional and modern dyed fabrics using tie, stitch and wax-resist methods.
+Skills: Fabric preparation, Tying and stitching patterns, Wax and paste resist, Dye mixing and fixing, Selling fabric and finished items.
+First step: Tie-dye one white T-shirt at home with a simple dye kit to learn how patterns form.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/adire.html
+
+### Aso-Oke Weaving
+Category: Fashion, Textiles & Leather. Typical training: 1–2 years. Start-up cost: Medium start-up cost. Weave aso-oke on traditional and broad looms for weddings, chieftaincy and festive wear.
+Skills: Setting up the loom, Warping and threading, Weaving patterns, Finishing and joining strips, Pricing custom orders.
+First step: Visit an aso-oke weaver and watch how the loom is warped before a single strip is woven.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/aso-oke.html
+
+### Shoemaking & Leatherwork
+Category: Fashion, Textiles & Leather. Typical training: 1–2 years. Start-up cost: Medium start-up cost. Make shoes, sandals, belts and leather goods by hand and with machines.
+Skills: Pattern cutting, Lasting and sole attachment, Leather stitching, Finishing and polishing, Bulk production for markets.
+First step: Make one pair of simple leather slippers with a shoemaker’s guidance.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/shoemaking.html
+
+### Bag Making
+Category: Fashion, Textiles & Leather. Typical training: 3–6 months. Start-up cost: Low start-up cost. Design and sew handbags, school bags, totes and purses from leather, fabric and Ankara.
+Skills: Pattern making, Cutting leather and fabric, Machine stitching, Fixing zips, straps and hardware, Branding and online sales.
+First step: Sew a simple Ankara tote bag. It teaches cutting, stitching and finishing in one project.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/bag-making.html
+
+### Embroidery & Monogramming
+Category: Fashion, Textiles & Leather. Typical training: 3–6 months. Start-up cost: Medium start-up cost. Add machine and hand embroidery to kaftans, uniforms, caps and corporate wear.
+Skills: Hand embroidery stitches, Embroidery machine operation, Digitising designs, Thread and fabric choice, Bulk orders for schools and companies.
+First step: Practise five hand embroidery stitches on scrap fabric to train your eye and hands.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/embroidery.html
+
+### Laundry & Dry Cleaning
+Category: Business & Services. Typical training: 1–3 months. Start-up cost: Medium start-up cost. Wash, dry-clean, iron and deliver clothes for busy homes, students and hotels.
+Skills: Fabric care and stain removal, Machine operation, Ironing and folding, Customer tracking and tagging, Pickup and delivery.
+First step: Work at a busy laundry for two weeks and learn how they tag and track every customer’s clothes.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/laundry.html
+
+### Hairdressing & Braiding
+Category: Beauty & Personal Care. Typical training: 1–2 years. Start-up cost: Low start-up cost. Braid, weave, relax, treat and style hair for everyday clients, brides and events.
+Skills: Braids, twists and cornrows, Weaves and frontal installs, Relaxing and treatments, Hair and scalp care, Salon hygiene and client care.
+First step: Buy a mannequin head and practise cornrows every day for two weeks.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/hairdressing.html
+
+### Barbing
+Category: Beauty & Personal Care. Typical training: 3–12 months. Start-up cost: Low start-up cost. Cut, fade, line up and groom hair and beards with clean, modern styles.
+Skills: Clipper and trimmer control, Fades and tapers, Line-ups and shaving, Tool sterilisation, Client care and booking.
+First step: Watch a skilled barber do three fades, then practise clipper control on a mannequin head.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/barbing.html
+
+### Makeup Artistry
+Category: Beauty & Personal Care. Typical training: 3–6 months. Start-up cost: Medium start-up cost. Do bridal, event and photo-shoot makeup that suits every skin tone and lasts all day.
+Skills: Skin preparation, Colour matching for dark skin tones, Bridal and glam looks, Brow and lash work, Kit hygiene.
+First step: Do one full look on a friend every week and photograph it in daylight to build your portfolio.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/makeup.html
+
+### Gele & Head-tie Styling
+Category: Beauty & Personal Care. Typical training: 1–2 months. Start-up cost: Low start-up cost. Tie stunning gele and head-ties for weddings, owambe parties and photo shoots, and make auto-gele.
+Skills: Fabric choice and folding, Classic and modern gele styles, Auto-gele making, Working fast at events, Social media marketing.
+First step: Practise one classic gele style every day for a week until you can tie it in under five minutes.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/gele.html
+
+### Nail Technology
+Category: Beauty & Personal Care. Typical training: 1–3 months. Start-up cost: Low start-up cost. Do manicures, pedicures, acrylics, gel polish and nail art in salons or as a mobile service.
+Skills: Nail hygiene and sterilisation, Manicure and pedicure, Acrylic and gel application, Nail art, Client booking.
+First step: Buy a practice hand and a basic kit, and practise clean polish application daily.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/nails.html
+
+### Wig Making & Revamping
+Category: Beauty & Personal Care. Typical training: 1–3 months. Start-up cost: Low start-up cost. Make, customise and revamp wigs, and install frontals and closures for clients.
+Skills: Ventilating and sewing on caps, Plucking and bleaching knots, Washing and revamping, Styling and colouring, Online sales.
+First step: Practise sewing a simple closure wig on a canvas head with guidance from a wig maker.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/wig-making.html
+
+### Soap, Cream & Cosmetics Production
+Category: Beauty & Personal Care. Typical training: 1–3 months. Start-up cost: Low start-up cost. Make liquid soap, bar soap, body creams, shea butter blends and hair products safely.
+Skills: Ingredient safety, Liquid and bar soap making, Creams and butters, Packaging and labelling, NAFDAC registration steps.
+First step: Join a hands-on soap-making class and make your first batch of liquid soap with a trainer present.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/cosmetics.html
+
+### Spa & Massage Therapy
+Category: Beauty & Personal Care. Typical training: 3–6 months. Start-up cost: Medium start-up cost. Offer massages, facials and body treatments in spas, hotels and gyms.
+Skills: Anatomy basics, Massage techniques, Facials and skin care, Hygiene and client comfort, Booking and customer care.
+First step: Enrol in a short spa therapy course with practical sessions supervised by a certified therapist.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/spa.html
+
+### Pottery & Ceramics
+Category: Arts, Crafts & Heritage. Typical training: 1–2 years. Start-up cost: Low start-up cost. Shape clay into pots, vases and decor on the wheel or by hand, then fire and glaze them.
+Skills: Clay preparation, Wheel throwing, Hand building, Firing and glazing, Selling to homes, hotels and tourists.
+First step: Visit a pottery and make one simple pinch pot with your hands.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/pottery.html
+
+### Wood Carving & Sculpture
+Category: Arts, Crafts & Heritage. Typical training: 2–3 years. Start-up cost: Low start-up cost. Carve masks, figures, doors, panels and decor from wood for homes, hotels and collectors.
+Skills: Choosing and preparing wood, Chisel and mallet work, Detailed carving, Sanding and finishing, Pricing art.
+First step: Carve a simple spoon from soft wood to learn how the grain behaves.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/wood-carving.html
+
+### Bronze & Brass Casting
+Category: Arts, Crafts & Heritage. Typical training: 2–4 years. Start-up cost: Medium start-up cost. Cast sculptures, plaques and decor in bronze and brass using the lost-wax method.
+Skills: Wax modelling, Mould making, Melting and pouring safely, Chasing and finishing, Selling art pieces.
+First step: Model a small object in wax. Lost-wax casting starts with a good wax model.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/bronze-casting.html
+
+### Cane & Rattan Weaving
+Category: Arts, Crafts & Heritage. Typical training: 6–12 months. Start-up cost: Low start-up cost. Weave baskets, chairs, lampshades and furniture from cane, rattan and raffia.
+Skills: Preparing cane and raffia, Weaving patterns, Frame building, Finishing and varnishing, Selling to hotels and homes.
+First step: Weave one small basket with a cane weaver to learn the basic pattern.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/cane-weaving.html
+
+### Calabash Carving & Decoration
+Category: Arts, Crafts & Heritage. Typical training: 3–6 months. Start-up cost: Low start-up cost. Carve and decorate calabashes into bowls, instruments, lamps and souvenirs.
+Skills: Preparing calabash, Engraving patterns, Colouring and burning designs, Finishing, Selling to tourists and events.
+First step: Practise engraving straight and curved lines on a small dried calabash.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/calabash.html
+
+### Goldsmithing & Jewellery
+Category: Arts, Crafts & Heritage. Typical training: 2–3 years. Start-up cost: High start-up cost. Make and repair rings, chains and earrings in gold, silver and brass.
+Skills: Metal cutting and shaping, Soldering, Stone setting, Polishing, Weighing and pricing metals.
+First step: Make a simple copper wire ring to learn bending, filing and polishing.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/jewellery.html
+
+### Bead Making & Bead Jewellery
+Category: Arts, Crafts & Heritage. Typical training: 1–3 months. Start-up cost: Low start-up cost. Make bead necklaces, bracelets, bags and bridal sets for weddings and fashion.
+Skills: Bead types and colours, Stringing and knotting, Bridal coral sets, Beaded bags and shoes, Pricing and sales.
+First step: Make one bracelet and one necklace this week with a simple bead kit.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/beads.html
+
+### Graphic Design
+Category: Creative Media & Design. Typical training: 6–12 months. Start-up cost: Medium start-up cost. Design logos, flyers, social posts and packaging that make brands look professional.
+Skills: Layout and typography, Colour and branding, Photoshop, Illustrator, CorelDRAW or Canva, Print preparation, Working with clients.
+First step: Redesign one flyer you see in your area and ask a designer for feedback.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/graphic-design.html
+
+### Photography
+Category: Creative Media & Design. Typical training: 6–12 months. Start-up cost: High start-up cost. Capture weddings, events, products and portraits, and edit them into photos people pay for.
+Skills: Camera settings and lighting, Posing and directing people, Photo editing, Event coverage, Pricing and booking.
+First step: Take 50 photos with your phone this week using window light, and pick your best five.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/photography.html
+
+### Videography & Video Editing
+Category: Creative Media & Design. Typical training: 6–12 months. Start-up cost: High start-up cost. Shoot and edit music videos, adverts, events and YouTube content.
+Skills: Camera and audio basics, Shot planning, Editing in Premiere Pro, DaVinci or CapCut, Colour and sound, Delivering to clients.
+First step: Shoot and edit a one-minute video about your street on your phone.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/videography.html
+
+### Music Production & Sound Engineering
+Category: Creative Media & Design. Typical training: 1–2 years. Start-up cost: High start-up cost. Make beats, record artists, and mix and master songs in a studio.
+Skills: Beat making in a DAW, Recording vocals, Mixing and mastering, Live sound setup, Studio business.
+First step: Install a free music app or DAW and remake a song you love, beat by beat.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/music-production.html
+
+### DJing & Event Sound
+Category: Creative Media & Design. Typical training: 3–6 months. Start-up cost: High start-up cost. Play music and run sound for parties, weddings, clubs and radio.
+Skills: Beatmatching and mixing, Reading the crowd, Sound system setup, Music library management, Event booking.
+First step: Practise mixing two songs smoothly on free DJ software for 30 minutes a day.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/dj.html
+
+### Content Creation
+Category: Creative Media & Design. Typical training: 3–6 months. Start-up cost: Low start-up cost. Plan, film and post content that grows audiences for yourself or brands.
+Skills: Scripting short videos, Phone filming and lighting, Editing for each platform, Analytics, Brand deals.
+First step: Pick one topic you know well and post three short videos about it this week.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/content-creation.html
+
+### Animation & Motion Graphics
+Category: Creative Media & Design. Typical training: 1–2 years. Start-up cost: Medium start-up cost. Create 2D and 3D animations, explainer videos and motion graphics for brands and films.
+Skills: Drawing and storyboarding, Animation principles, Blender or After Effects, Character animation, Rendering and delivery.
+First step: Animate a bouncing ball in a free tool like Blender or a flipbook app.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/animation.html
+
+### Fine Art & Portrait Painting
+Category: Creative Media & Design. Typical training: 1–3 years. Start-up cost: Low start-up cost. Paint and draw portraits, murals and artworks for clients, galleries and buildings.
+Skills: Drawing and proportion, Colour mixing, Portraits from photos, Murals and large work, Pricing and commissions.
+First step: Draw one portrait in pencil every day for two weeks and keep them all to see your progress.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/fine-art.html
+
+### Event Decoration & Planning
+Category: Creative Media & Design. Typical training: 3–6 months. Start-up cost: Medium start-up cost. Decorate and plan weddings, birthdays and corporate events with balloons, flowers, drapes and lighting.
+Skills: Balloon and floral decor, Draping and table setting, Event planning and timelines, Vendor management, Budgeting.
+First step: Volunteer to help a decorator set up for one event and take photos of each stage.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/event-decor.html
+
+### Interior Decoration
+Category: Creative Media & Design. Typical training: 6–12 months. Start-up cost: Medium start-up cost. Style homes, offices and shops with colour, furniture, lighting and curtains.
+Skills: Colour and space planning, Furniture and finishes, Curtains and soft furnishing, Mood boards and 3D sketches, Client budgets.
+First step: Make a mood board for one room in your home with colours, furniture and lighting ideas.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/interior-decor.html
+
+### Printing & Branding
+Category: Creative Media & Design. Typical training: 6–12 months. Start-up cost: Medium start-up cost. Print T-shirts, banners, stickers, mugs and signs with screen, heat-press and large-format printing.
+Skills: Screen printing, Heat press and vinyl, Large-format printing, File preparation, Bulk orders and pricing.
+First step: Visit a print shop and watch one T-shirt order go from design file to finished shirt.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/printing.html
+
+### Software Development
+Category: ICT & Digital. Typical training: 9 months – 1.5 years. Start-up cost: Medium start-up cost. Build websites, mobile apps and business tools. Learn by shipping real projects under a senior developer.
+Skills: HTML, CSS and JavaScript, A backend language such as Python or Node.js, Git and teamwork, Debugging, Talking to clients about requirements.
+First step: Build a one-page website about yourself with HTML and CSS this week.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/software-dev.html
+
+### Web Design & WordPress
+Category: ICT & Digital. Typical training: 3–6 months. Start-up cost: Medium start-up cost. Design and launch websites for small businesses, churches, schools and NGOs.
+Skills: Web layout and design, WordPress and page builders, Domains and hosting, Basic SEO, Client handover and support.
+First step: Build a free practice website for a local business you know, then show it to the owner.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/web-design.html
+
+### Data Analysis
+Category: ICT & Digital. Typical training: 6–9 months. Start-up cost: Medium start-up cost. Turn sales records, surveys and spreadsheets into clear answers that help businesses decide.
+Skills: Excel and Google Sheets, SQL basics, Charts and dashboards, Power BI or similar tools, Presenting findings.
+First step: Put a month of your own spending into a spreadsheet and make a chart of where the money went.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/data-analysis.html
+
+### Cybersecurity
+Category: ICT & Digital. Typical training: 1–1.5 years. Start-up cost: Medium start-up cost. Protect people and businesses from scams, hacking and data theft by finding weak spots first.
+Skills: Networking fundamentals, Linux basics, Security tools, Risk assessment, Writing clear reports.
+First step: Turn on two-factor authentication on all your accounts and learn how phishing messages work.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/cybersecurity.html
+
+### IT Support & Networking
+Category: ICT & Digital. Typical training: 9–12 months. Start-up cost: Medium start-up cost. Set up and support computers, printers, Wi-Fi and office networks for schools, offices and shops.
+Skills: Hardware troubleshooting, Windows and Linux setup, Network cabling and Wi-Fi, User support, Basic cloud tools.
+First step: Learn what an IP address, router and switch do, then set up your home Wi-Fi password and settings.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/it-support.html
+
+### Digital Marketing
+Category: ICT & Digital. Typical training: 3–6 months. Start-up cost: Low start-up cost. Help businesses find customers online through social media, ads, email and good writing.
+Skills: Social media strategy, Copywriting, Paid ads, WhatsApp and email marketing, Measuring results.
+First step: Offer to run the social media page of a small business you know for one month, for free, as practice.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/digital-marketing.html
+
+### UI/UX Design
+Category: ICT & Digital. Typical training: 6–9 months. Start-up cost: Medium start-up cost. Design apps and websites that are easy and pleasant to use, from research to clickable prototypes.
+Skills: User research, Wireframing, Figma, Visual design, Usability testing.
+First step: Pick an app you use daily, list three things that frustrate you, and sketch better screens on paper.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/ui-ux.html
+
+### Draughtsmanship & CAD
+Category: Technical & Industrial. Typical training: 1–2 years. Start-up cost: Medium start-up cost. Draw building plans and engineering drawings by hand and with AutoCAD for architects and engineers.
+Skills: Technical drawing, AutoCAD, Building plans and elevations, Measurements and scales, Working with architects.
+First step: Measure one room in your home and draw it to scale on paper with a ruler.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/draughtsmanship.html
+
+### Land Survey Assistant
+Category: Technical & Industrial. Typical training: 1–2 years. Start-up cost: Low start-up cost. Assist surveyors with measurements, beacons and site plans on land and construction projects.
+Skills: Using survey instruments, Field measurements, Beacon placement, GPS basics, Record keeping.
+First step: Ask a registered surveyor if they need a field assistant, and learn how a total station is set up.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/survey-assistant.html
+
+### Laboratory & Food Quality Control
+Category: Technical & Industrial. Typical training: 6–12 months. Start-up cost: Low start-up cost. Test and inspect food, water and products in factories and labs so they are safe and consistent.
+Skills: Lab safety, Sampling and testing, Hygiene standards, Record keeping, Process inspection.
+First step: Learn the names and uses of 15 basic lab instruments, then seek an industrial attachment in a food factory.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/lab-quality.html
+
+### Process Plant Operator (Oil & Gas)
+Category: Technical & Industrial. Typical training: 2–3 years. Start-up cost: Low start-up cost. Operate and monitor pumps, valves and processing units in oil, gas and manufacturing plants.
+Skills: Process safety (HSE), Pumps, valves and compressors, Reading P&ID diagrams, Control room basics, Shift reporting.
+First step: Take a basic HSE safety course and learn how to read a simple process flow diagram.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/process-operator.html
+
+### Telecom Mast Technician
+Category: Technical & Industrial. Typical training: 6–12 months. Start-up cost: Low start-up cost. Install and maintain telecom masts, antennas, fibre and power systems that keep networks on.
+Skills: Working at height safely, Antenna and radio installation, Fibre splicing, Site power and generators, Fault reporting.
+First step: Complete a working-at-height safety course before anything else. Contractors ask for it first.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/telecom.html
+
+### Bookkeeping & Small Business Accounts
+Category: Business & Services. Typical training: 3–6 months. Start-up cost: Low start-up cost. Keep sales, expenses and stock records for shops and small businesses so they know if they are making profit.
+Skills: Recording sales and expenses, Stock records, Excel and accounting apps, Profit and loss basics, Tax basics for small businesses.
+First step: Record every sale and expense of a small shop you know for one week in a notebook.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/bookkeeping.html
+
+### Logistics & Dispatch Operations
+Category: Business & Services. Typical training: 1–3 months. Start-up cost: Medium start-up cost. Run deliveries for online shops, restaurants and companies: routes, riders, packages and payments.
+Skills: Route planning, Safe riding and driving, Package handling, Delivery apps and tracking, Customer service.
+First step: Learn the main routes in your city on a map app and shadow a dispatch rider for a few days.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/logistics.html
+
+### POS & Mobile Money Agent
+Category: Business & Services. Typical training: 1–2 months. Start-up cost: Medium start-up cost. Run a POS and mobile money point for cash withdrawals, transfers and bill payments in your community.
+Skills: Using POS terminals, Cash handling and float management, Fraud and scam awareness, Record keeping, Customer service.
+First step: Work at a busy POS stand for two weeks and learn how they keep cash and records balanced every day.
+Guide: https://apprentice-pathway-explorer.vercel.app/trade/pos-agent.html
