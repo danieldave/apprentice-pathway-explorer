@@ -116,7 +116,7 @@ global.fetch = async (url, opts) => {
   });
 
   console.log('SEO / AEO / GEO');
-  const pages = ['index.html', 'trades.html', 'careers.html', 'skills.html', 'planner.html', 'opportunities.html', 'category/index.html', 'tools.html', 'agreement.html', 'passport.html', 'card.html', 'faq.html', 'about.html']
+  const pages = ['index.html', 'trades.html', 'careers.html', 'skills.html', 'planner.html', 'opportunities.html', 'category/index.html', 'tools.html', 'agreement.html', 'passport.html', 'card.html', 'faq.html', 'about.html', 'which-trade.html', 'cost.html', 'ask-a-master.html', 'whats-new.html']
     .concat(Object.keys(D.CATEGORIES).map((c) => `category/${c}.html`), D.TRADES.map((t) => `trade/${t.id}.html`));
   await ok(`${pages.length} pages: title, description, canonical, one h1, valid JSON-LD`, () => {
     pages.forEach((f) => {
@@ -148,6 +148,51 @@ global.fetch = async (url, opts) => {
     const rb = fs.readFileSync(path.join(ROOT, 'robots.txt'), 'utf8');
     assert.ok(rb.includes('GPTBot') && rb.includes('Disallow: /api/'));
     assert.ok(fs.readFileSync(path.join(ROOT, 'llms.txt'), 'utf8').includes(`${D.TRADES.length} trades`));
+  });
+  console.log('New tools: Which trade fits me?, Cost & time, Ask a Master card');
+  global.durationLabel = D.durationLabel;
+  const F = require('../js/fit.js');
+  const C = require('../js/cost.js');
+  await ok('the quiz has 10 questions and always gives 3 different, real trades with reasons', () => {
+    assert.strictEqual(F.QUESTIONS.length, 10);
+    for (let n = 0; n < 200; n++) {
+      const ans = F.QUESTIONS.map((q) => Math.floor(Math.random() * q.a.length));
+      const top = F.rank(ans, D.TRADES);
+      assert.strictEqual(top.length, 3); assert.strictEqual(new Set(top.map((r) => r.t.id)).size, 3);
+      top.forEach((r) => { assert.ok(fs.existsSync(path.join(ROOT, 'trade', r.t.id + '.html')), r.t.id); assert.ok(r.reasons.length, 'reasons for ' + r.t.id); });
+    }
+  });
+  await ok('quiz answers lead to sensible trades (farming -> agric, fashion -> fashion or beauty)', () => {
+    const farm = F.rank([2, 2, 2, 1, 1, 3, 0, 1, 1, 1], D.TRADES); assert.strictEqual(farm[0].t.cat, 'agric');
+    const style = F.rank([1, 1, 2, 2, 0, 1, 1, 0, 0, 1], D.TRADES); assert.ok(['fashion', 'beauty', 'crafts'].includes(style[0].t.cat), style[0].t.cat);
+    const quick = F.rank([0, 0, 0, 0, 1, 2, 1, 2, 0, 0], D.TRADES); quick.forEach((r) => assert.ok(r.t.months[0] <= 12, r.t.id + ' is too long for "less than 6 months"'));
+  });
+  await ok('the cost calculator adds up correctly and refuses nonsense', () => {
+    const r = C.calc({ months: 12, fee: 5000, tools: 25000, start: 10000, monthly: 2000, freedom: 20000, test: 8000, saveMonths: 3 });
+    assert.strictEqual(r.atStart, 35000); assert.strictEqual(r.everyMonth, 7000); assert.strictEqual(r.atEnd, 28000);
+    assert.strictEqual(r.total, 35000 + 28000 + 7000 * 12); assert.strictEqual(r.saveEach, Math.ceil(35000 / 3)); assert.strictEqual(r.perWeek, Math.ceil(7000 * 12 / 52));
+    const bad = C.calc({ months: -4, fee: 'abc', tools: '-500', start: '1e99' });
+    assert.strictEqual(bad.months, 1); assert.strictEqual(bad.everyMonth, 0); assert.ok(bad.total <= 100000000);
+    const st = C.stages(['a', 'b', 'c'], 12); assert.deepStrictEqual(st.map((x) => [x.from, x.to]), [[1, 4], [5, 8], [9, 12]]);
+    assert.strictEqual(C.stages(['a', 'b', 'c', 'd', 'e', 'f'], 2).length, 6);
+  });
+  await ok('example prices are clearly labelled as examples on the cost page', () => {
+    const h = fs.readFileSync(path.join(ROOT, 'cost.html'), 'utf8');
+    assert.ok(h.includes('Example numbers, not facts')); assert.ok((h.match(/Example: change me/g) || []).length >= 6);
+    assert.ok(fs.readFileSync(path.join(ROOT, 'trade/welding.html'), 'utf8').includes('cost.html?trade=welding'));
+  });
+  await ok('Ask a Master: 10 real tick buttons, a picture card and WhatsApp sharing', () => {
+    const h = fs.readFileSync(path.join(ROOT, 'ask-a-master.html'), 'utf8');
+    assert.strictEqual((h.match(/<button type="button" class="aq-box" aria-pressed="false" aria-label=/g) || []).length, 10);
+    assert.ok(h.includes('id="aq-canvas"') && h.includes('id="aq-wa"') && h.includes('js/master-card.js'));
+    assert.strictEqual((h.match(/"HowToStep"/g) || []).length, 10);
+  });
+  await ok("new pages are in the sitemap and the offline cache; What's new credits the team", () => {
+    const sm = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
+    ['which-trade.html', 'cost.html', 'whats-new.html'].forEach((f) => assert.ok(sm.includes('/' + f + '<'), f));
+    const sw = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
+    ['which-trade.html', 'cost.html', 'whats-new.html', 'js/fit.js', 'js/cost.js', 'js/master-card.js'].forEach((f) => assert.ok(sw.includes('"' + f + '"'), 'sw ' + f));
+    assert.ok(fs.readFileSync(path.join(ROOT, 'whats-new.html'), 'utf8').includes('the ByteBusters team at Yewa College'));
   });
   await ok('no API key in any website file', () => {
     ['js/app.js', 'js/config.js', 'js/i18n.js', 'js/tools.js', 'index.html'].forEach((f) => assert.ok(!/sk-[A-Za-z0-9_-]{20,}/.test(fs.readFileSync(path.join(ROOT, f), 'utf8')), f));

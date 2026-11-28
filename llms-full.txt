@@ -10,6 +10,10 @@ Key facts:
 
 ## Tools
 - [Pathway Finder quiz and learning plan](https://apprentice-pathway-explorer.vercel.app/planner.html)
+- [Which trade fits me?](https://apprentice-pathway-explorer.vercel.app/which-trade.html): 10 one-tap questions, top 3 trades with reasons
+- [Cost & time to learn](https://apprentice-pathway-explorer.vercel.app/cost.html): calculator for training months, fees, tools, freedom and trade test; example prices are labelled as examples
+- [Ask a Master](https://apprentice-pathway-explorer.vercel.app/ask-a-master.html): 10 questions to ask before joining a workshop, printable and shareable
+- [What's new](https://apprentice-pathway-explorer.vercel.app/whats-new.html): the latest tools from the ByteBusters team at Yewa College
 - [Programmes, trade tests and help in every state](https://apprentice-pathway-explorer.vercel.app/opportunities.html)
 - [Apprenticeship Agreement Builder](https://apprentice-pathway-explorer.vercel.app/agreement.html): a fair written agreement between master and apprentice, with a fairness check
 - [Skill Passport](https://apprentice-pathway-explorer.vercel.app/passport.html): a logbook of trade skills confirmed by the master with a PIN, shareable as a signed link

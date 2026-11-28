@@ -131,7 +131,9 @@ function footer(root) {
       <h2 data-i18n="foot.plan">Plan</h2>
       <ul>
         <li><a href="${root}planner.html">Pathway Finder</a></li>
+        <li><a href="${root}which-trade.html">Which trade fits me? (quick quiz)</a></li>
         <li><a href="${root}planner.html#plan">Learning plan builder</a></li>
+        <li><a href="${root}cost.html">Cost &amp; time calculator</a></li>
         <li><a href="${root}dashboard.html">My Dashboard</a></li>
       </ul>
     </div>
@@ -144,6 +146,8 @@ function footer(root) {
         <li><a href="${root}passport.html">Skill Passport</a></li>
         <li><a href="${root}card.html">Artisan profile card</a></li>
         <li><a href="${root}faq.html">Questions &amp; answers (FAQ)</a></li>
+        <li><a href="${root}ask-a-master.html">Questions to ask a master</a></li>
+        <li><a href="${root}whats-new.html">What's new</a></li>
         <li><a href="${root}about.html">About / who built this</a></li>
       </ul>
     </div>
@@ -167,7 +171,7 @@ ${extra || ''}</body>
 `;
 }
 
-function page({ file, title, description, page, root = '', main, jsonld, bodyAttrs = '', noindex }) {
+function page({ file, title, description, page, root = '', main, jsonld, bodyAttrs = '', noindex, extra }) {
   if (!jsonld && !noindex && SITE_URL) {
     const url = SITE_URL + '/' + (file === 'index.html' ? '' : file);
     const name = (main.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [, title])[1].replace(/<[^>]+>/g, '').trim();
@@ -175,7 +179,7 @@ function page({ file, title, description, page, root = '', main, jsonld, bodyAtt
       { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL + '/' }, { '@type': 'ListItem', position: 2, name, item: url }] }];
   }
   let html = head({ title, description, root, pathName: noindex ? null : file, jsonld, noindex }) +
-    `<body data-page="${page}" data-root="${root}"${bodyAttrs}>\n` + header(root, page) + `<main id="main">\n${main}\n</main>\n` + footer(root) + scripts(root, page);
+    `<body data-page="${page}" data-root="${root}"${bodyAttrs}>\n` + header(root, page) + `<main id="main">\n${main}\n</main>\n` + footer(root) + scripts(root, page, extra);
   if (PREVIEW && file === 'index.html') {
     // single-page preview hosts wrap the main file themselves: keep only the head bits and the body content
     html = html.replace(/<!DOCTYPE html>\n<html lang="en-NG">\n<head>\n<meta charset="UTF-8">\n<meta name="viewport"[^>]*>\n/, '')
@@ -406,6 +410,7 @@ for (const t of D.TRADES) {
         <div><h2 data-i18n="trade.faq">Questions people ask</h2>${faqHTML(tradeFAQ(t))}</div>
         <div class="row-actions">
           <a class="btn btn-primary" href="../planner.html#t-${t.id}"><span data-i18n="trade.buildPlan">Build my learning plan</span> ${icon('arrow')}</a>
+          <a class="btn btn-ghost" href="../cost.html?trade=${t.id}">Work out the cost &amp; time</a>
           <a class="btn btn-ghost" href="../agreement.html?trade=${t.id}">Make a fair agreement with a master</a>
           <a class="btn btn-ghost" href="../passport.html?trade=${t.id}">Start my Skill Passport</a>
           <button type="button" class="btn btn-ghost" data-ask-trade="${t.id}">${icon('chat')} <span data-i18n="trade.ask">Ask the AI Trainer about this trade</span></button>
@@ -595,39 +600,62 @@ const AG_FAQ = [
   ['How long should an apprenticeship last?', 'It depends on the trade. Each trade page shows the typical time, for example welding about 2 to 3 years. Our fairness check warns you if an agreement is much longer than usual.'],
   ['Is this agreement a legal document?', 'It is a clear written record that people sign in front of witnesses. It is not legal advice. For large sums of money or disputes, talk to a lawyer, the trade association or a community leader.']
 ];
+// The 10 questions (used for the card, its tick boxes, the HowTo labels and the share picture)
+const ASK_QS = [
+  ["How long will my training last?", "Ask for the number of months or years. Compare it with the usual time on the trade page. If it is much longer, ask why."],
+  ["What will I pay, and when?", "Ask for the full fee, what it covers, and whether you can pay in parts. Ask what happens to the money if training stops early."],
+  ["What days and hours will I work?", "A fair workshop gives you rest days and time for church, mosque or school. Write the hours down."],
+  ["What exactly will I learn, and in what order?", "Ask the master to list the skills. Tick them off in your Skill Passport as you learn each one."],
+  ["Who will teach me: you or a senior apprentice?", "Both are normal. You should still get time with the master on the hard skills."],
+  ["Which safety gear will I use, and who provides it?", "Goggles, gloves, boots or a mask, depending on the trade. No gear means real danger. Do not start without it."],
+  ["Will you help me take a trade test or NSQ certificate?", "A certificate lets you prove your skill anywhere in Nigeria. Ask when you can sit for it."],
+  ["What does the freedom ceremony cost?", "Ask now, not at the end. Agree the amount and put it in the written agreement."],
+  ["Can I speak to someone you trained before?", "A good master is proud of past apprentices. Talk to one and ask how they were treated."],
+  ["Will we sign a written agreement with a witness?", "Use the free Apprenticeship Agreement tool. Your parent or guardian should sign too."]
+];
 written.push(page({
   file: 'ask-a-master.html', page: 'tools',
   title: `10 questions to ask a master before an apprenticeship`,
   description: 'A free printable card: the 10 questions every young person in Nigeria should ask a master before joining a workshop, with what a good answer sounds like.',
-  jsonld: [{ '@type': 'HowTo', name: 'How to choose a master for an apprenticeship in Nigeria', step: [{"@type": "HowToStep", "name": "How long will my training last?", "text": "Ask for the number of months or years. Compare it with the usual time on the trade page. If it is much longer, ask why."}, {"@type": "HowToStep", "name": "What will I pay, and when?", "text": "Ask for the full fee, what it covers, and whether you can pay in parts. Ask what happens to the money if training stops early."}, {"@type": "HowToStep", "name": "What days and hours will I work?", "text": "A fair workshop gives you rest days and time for church, mosque or school. Write the hours down."}, {"@type": "HowToStep", "name": "What exactly will I learn, and in what order?", "text": "Ask the master to list the skills. Tick them off in your Skill Passport as you learn each one."}, {"@type": "HowToStep", "name": "Who will teach me: you or a senior apprentice?", "text": "Both are normal. You should still get time with the master on the hard skills."}, {"@type": "HowToStep", "name": "Which safety gear will I use, and who provides it?", "text": "Goggles, gloves, boots or a mask, depending on the trade. No gear means real danger. Do not start without it."}, {"@type": "HowToStep", "name": "Will you help me take a trade test or NSQ certificate?", "text": "A certificate lets you prove your skill anywhere in Nigeria. Ask when you can sit for it."}, {"@type": "HowToStep", "name": "What does the freedom ceremony cost?", "text": "Ask now, not at the end. Agree the amount and put it in the written agreement."}, {"@type": "HowToStep", "name": "Can I speak to someone you trained before?", "text": "A good master is proud of past apprentices. Talk to one and ask how they were treated."}, {"@type": "HowToStep", "name": "Will we sign a written agreement with a witness?", "text": "Use the free Apprenticeship Agreement tool. Your parent or guardian should sign too."}] }],
+  jsonld: [{ '@type': 'HowTo', name: 'How to choose a master for an apprenticeship in Nigeria', step: ASK_QS.map(([name, text]) => ({ '@type': 'HowToStep', name, text })) }],
   main: toolHead('Ask a Master', 'Ask a Master: 10 questions before you join', 'before you agree to learn a trade, ask the master these 10 questions and write down the answers. A good master answers them gladly. Print the card or save it on your phone and take it with you.') + `
   <section class="section"><div class="wrap" style="max-width:820px">
-    <p class="aq-actions"><button class="btn" type="button" onclick="window.print()">🖨️ Print the card</button> <button class="btn btn-ghost" type="button" id="aq-share">📣 Send to a friend</button> <a class="btn btn-ghost" href="agreement.html">📝 Write the agreement</a></p>
+    <p class="aq-actions"><button class="btn" type="button" onclick="window.print()">🖨️ Print the card</button> <button class="btn btn-ghost" type="button" id="aq-share">📣 Send to a friend</button> <a class="btn btn-ghost" href="agreement.html">📝 Write the agreement</a> <a class="btn btn-ghost" href="cost.html">🧮 Work out the cost</a></p>
     <div class="aq-card" id="aq-card"><div class="aq-top"><b>ASK A MASTER</b><span>10 questions before I join a workshop</span></div>
-      <ol class="aq-list"><li><b>How long will my training last?</b><span>Ask for the number of months or years. Compare it with the usual time on the trade page. If it is much longer, ask why.</span><i class="aq-box" aria-hidden="true"></i></li><li><b>What will I pay, and when?</b><span>Ask for the full fee, what it covers, and whether you can pay in parts. Ask what happens to the money if training stops early.</span><i class="aq-box" aria-hidden="true"></i></li><li><b>What days and hours will I work?</b><span>A fair workshop gives you rest days and time for church, mosque or school. Write the hours down.</span><i class="aq-box" aria-hidden="true"></i></li><li><b>What exactly will I learn, and in what order?</b><span>Ask the master to list the skills. Tick them off in your Skill Passport as you learn each one.</span><i class="aq-box" aria-hidden="true"></i></li><li><b>Who will teach me: you or a senior apprentice?</b><span>Both are normal. You should still get time with the master on the hard skills.</span><i class="aq-box" aria-hidden="true"></i></li><li><b>Which safety gear will I use, and who provides it?</b><span>Goggles, gloves, boots or a mask, depending on the trade. No gear means real danger. Do not start without it.</span><i class="aq-box" aria-hidden="true"></i></li><li><b>Will you help me take a trade test or NSQ certificate?</b><span>A certificate lets you prove your skill anywhere in Nigeria. Ask when you can sit for it.</span><i class="aq-box" aria-hidden="true"></i></li><li><b>What does the freedom ceremony cost?</b><span>Ask now, not at the end. Agree the amount and put it in the written agreement.</span><i class="aq-box" aria-hidden="true"></i></li><li><b>Can I speak to someone you trained before?</b><span>A good master is proud of past apprentices. Talk to one and ask how they were treated.</span><i class="aq-box" aria-hidden="true"></i></li><li><b>Will we sign a written agreement with a witness?</b><span>Use the free Apprenticeship Agreement tool. Your parent or guardian should sign too.</span><i class="aq-box" aria-hidden="true"></i></li></ol>
+      <ol class="aq-list">${ASK_QS.map(([q, a]) => `<li><b>${esc(q)}</b><span>${esc(a)}</span><button type="button" class="aq-box" aria-pressed="false" aria-label="Clear answer: ${esc(q)}"></button></li>`).join('')}</ol>
       <p class="aq-foot">Tick each box when you have a clear answer. Fewer than 7 ticks? Visit another workshop before you decide. · Apprentice Pathways, Yewa College ByteBusters</p></div>
+    <p class="aq-count" id="aq-count" aria-live="polite"></p>
+    <div class="panel aq-make">
+      <h2>Share the card</h2>
+      <p class="note">Make a picture of the 10 questions to keep in your gallery or send to a friend, or send them as a WhatsApp message.</p>
+      <label class="check"><input type="checkbox" id="aq-mine"> Show my ticks on the picture</label>
+      <canvas id="aq-canvas" width="1080" height="1350" role="img" aria-label="Picture card with the 10 questions to ask a master"></canvas>
+      <div class="row-actions"><button class="btn btn-primary" type="button" id="aq-pic">🖼️ Save or share the picture</button><button class="btn btn-ghost" type="button" id="aq-wa">💬 Send on WhatsApp</button><button class="btn btn-ghost" type="button" id="aq-clear">Clear my ticks</button></div>
+      <p class="note" id="aq-note" aria-live="polite"></p>
+    </div>
     <p class="note" style="margin-top:14px">Take a parent, guardian or older relative with you. This card is a guide, not legal advice.</p>
   </div></section>
   <style>.aq-actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}.aq-card{background:#fff;color:#1c1917;border:3px solid #1c1917;border-radius:18px;overflow:hidden}.aq-top{background:#1c1917;color:#fff;padding:14px 18px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}.aq-top b{font-size:1.4rem;letter-spacing:.06em}
-  .aq-list{margin:0;padding:6px 18px 6px 44px}.aq-list li{position:relative;padding:11px 44px 11px 0;border-bottom:1px dashed #cfc8bd}.aq-list li:last-child{border:0}.aq-list b{display:block;font-size:1.05rem}.aq-list span{display:block;color:#57534e;font-size:.93rem}
-  .aq-box{position:absolute;right:0;top:14px;width:26px;height:26px;border:2.5px solid #1c1917;border-radius:6px;cursor:pointer}.aq-box.on{background:#16a34a;border-color:#16a34a}.aq-box.on::after{content:"✓";color:#fff;font-weight:900;position:absolute;inset:0;display:grid;place-items:center;font-style:normal}
-  .aq-foot{margin:0;padding:10px 18px;background:#f5f1ea;font-size:.85rem;color:#44403c}
-  @media print{header,footer,.page-head,.aq-actions,.note,nav{display:none!important}.aq-card{border-width:2px}.section{padding:0!important}}</style>
-  <script>(function(){var k="ape-askmaster",on=[];try{on=JSON.parse(localStorage.getItem(k)||"[]")}catch(e){}
-  document.querySelectorAll(".aq-box").forEach(function(b,i){if(on.indexOf(i)>-1)b.classList.add("on");b.addEventListener("click",function(){b.classList.toggle("on");on=[];document.querySelectorAll(".aq-box").forEach(function(x,j){if(x.classList.contains("on"))on.push(j)});try{localStorage.setItem(k,JSON.stringify(on))}catch(e){}})});
-  document.getElementById("aq-share").onclick=function(){var t="10 questions to ask a master before you start an apprenticeship: "+location.href;if(navigator.share)navigator.share({text:t}).catch(function(){});else if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){document.getElementById("aq-share").textContent="Copied ✓"})};})();</script>`
+  .aq-list{margin:0;padding:6px 18px 6px 44px}.aq-list li{position:relative;padding:11px 56px 11px 0;border-bottom:1px dashed #cfc8bd}.aq-list li:last-child{border:0}.aq-list b{display:block;font-size:1.05rem}.aq-list span{display:block;color:#57534e;font-size:.93rem}
+  .aq-box{position:absolute;right:0;top:10px;width:44px;height:44px;background:#fff;border:3px solid #1c1917;border-radius:8px;cursor:pointer;padding:0}.aq-box:focus-visible{outline:3px solid #f2c94c;outline-offset:2px}.aq-box.on{background:#16a34a;border-color:#16a34a}.aq-box.on::after{content:"✓";color:#fff;font-weight:900;font-size:1.4rem;position:absolute;inset:0;display:grid;place-items:center}
+  .aq-foot{margin:0;padding:10px 18px;background:#f5f1ea;font-size:.85rem;color:#44403c}.aq-count{font-weight:700;margin:12px 0 18px}
+  .aq-make canvas{display:block;width:100%;max-width:340px;height:auto;margin:12px 0;border:1px solid var(--line);border-radius:12px}
+  @media print{header,footer,.page-head,.aq-actions,.aq-make,.aq-count,.note,nav{display:none!important}.aq-card{border-width:2px}.section{padding:0!important}}</style>`,
+  extra: '<script src="js/master-card.js"></script>\n'
 }));
 
 written.push(page({
   file: 'tools.html', page: 'tools',
   title: `Apprentice tools: agreement, skill passport & profile card | Apprentice Pathways`,
   description: 'Free tools for Nigerian apprentices: a fair apprenticeship agreement, a Skill Passport confirmed by your master, and a WhatsApp profile card.',
-  main: toolHead('Overview', 'Apprentice Tools', 'four free tools that protect apprentices and help artisans find customers. Everything is saved on your own phone.') + `
+  main: toolHead('Overview', 'Apprentice Tools', 'six free tools that protect apprentices, help you choose and plan, and help artisans find customers. Everything is saved on your own phone.') + `
   <section class="section"><div class="wrap tool-grid">
     <a class="tool-card" href="agreement.html"><span class="tool-num">A</span><h2 data-i18n="tools.agTitle">Apprenticeship Agreement</h2><p data-i18n="tools.agLead">Write a fair agreement with your master before you start: length, fee, hours and freedom terms. Our fairness check warns you about unfair terms.</p><span class="go"><span data-i18n="tools.open">Open</span> ${icon('arrow')}</span></a>
     <a class="tool-card" href="passport.html"><span class="tool-num">B</span><h2 data-i18n="tools.ppTitle">Skill Passport</h2><p data-i18n="tools.ppLead">Tick off every skill as you learn it. Your master confirms with a PIN. Share a signed link as proof for customers, SUPA screening or a trade test.</p><span class="go"><span data-i18n="tools.open">Open</span> ${icon('arrow')}</span></a>
     <a class="tool-card" href="card.html"><span class="tool-num">C</span><h2 data-i18n="tools.cdTitle">Artisan Profile Card</h2><p data-i18n="tools.cdLead">Make a WhatsApp-ready business card and a mini web page with your skills, area and a QR code.</p><span class="go"><span data-i18n="tools.open">Open</span> ${icon('arrow')}</span></a>
     <a class="tool-card" href="ask-a-master.html"><span class="tool-num">D</span><h2>Ask a Master</h2><p>The 10 questions to ask before you join a workshop, on a card you can print or keep on your phone.</p><span class="tool-go">Open the card →</span></a>
+    <a class="tool-card" href="cost.html"><span class="tool-num">E</span><h2>Cost &amp; Time to Learn</h2><p>Type the months, the monthly fee and the tools. See the total, what to pay and when, and a month-by-month plan.</p><span class="tool-go">Work it out →</span></a>
+    <a class="tool-card" href="which-trade.html"><span class="tool-num">F</span><h2>Which Trade Fits Me?</h2><p>10 quick questions, one tap each. Get your top 3 trades and the reasons they suit you.</p><span class="tool-go">Take the quiz →</span></a>
   </div></section>`
 }));
 
@@ -850,6 +878,113 @@ written.push(page({
   </div></section>`
 }));
 
+/* ---------------- WHICH TRADE FITS ME? (10 one-tap questions) ---------------- */
+const FIT_FAQ = [
+  ['How do I know which trade is right for me?', 'Think about what you enjoy, how you like to work, how long you can train and how much you can spend on tools. Our 10-question quiz uses those answers to suggest 3 trades and says why each one fits. Then visit a workshop and talk to people who do the work.'],
+  ['Is the quiz result final?', 'No. It is a starting point. Open each trade to see the training time, skills and first step, try the longer Pathway Finder, and spend a day watching the work before you decide.'],
+  ['Is my quiz answer saved or sent anywhere?', 'No. The quiz runs on your phone and nothing is sent or stored.']
+];
+written.push(page({
+  file: 'which-trade.html', page: 'planner',
+  title: `Which trade fits me? A 10-question quiz for Nigeria`,
+  description: 'Answer 10 quick one-tap questions and get the 3 trades that fit you best, with the reasons, training time and start-up cost. Free, no sign-up.',
+  jsonld: [faqLD(FIT_FAQ), { '@context': 'https://schema.org', '@type': 'Quiz', name: 'Which trade fits me?', about: 'Choosing a trade or apprenticeship in Nigeria', educationalLevel: 'Beginner', isAccessibleForFree: true, inLanguage: 'en-NG' }],
+  main: `
+  <section class="mat page-head">
+    <div class="wrap">
+      <p class="crumbs"><a href="${link('', 'index.html')}">Home</a><span>/</span><a href="planner.html" data-i18n="nav.planner">Pathway Planner</a><span>/</span><span>Which trade fits me?</span></p>
+      <h1>Which trade fits me?</h1>
+      <p class="answer-box"><b data-i18n="trade.quick">Quick answer</b>: answer <strong>10 quick questions</strong> with one tap each. You get the <strong>3 trades</strong> that fit you best and the reasons why. It takes about 2 minutes and nothing is saved or sent.</p>
+    </div>
+  </section>
+  <section class="section"><div class="wrap">
+    <div class="quiz panel fit" id="fit" aria-live="polite"><p class="note">Loading the quiz…</p></div>
+    <div style="max-width:820px;margin-top:32px"><h2 data-i18n="trade.faq">Questions people ask</h2>${faqHTML(FIT_FAQ)}</div>
+  </div></section>
+  <style>.fit{max-width:820px}.fit-q{border:0;padding:0;margin:0}.fit-q legend{padding:0;margin-bottom:14px}.fit-q h2{font-family:var(--font-display);font-weight:800;font-size:clamp(1.5rem,4vw,2rem);line-height:1.15;outline:none}
+  .fit-opts{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.fit-opt{display:flex;align-items:center;gap:12px;min-height:60px;padding:12px 16px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:inherit;font-weight:700;font-size:1.02rem;text-align:left;cursor:pointer}
+  .fit-opt:hover,.fit-opt[aria-pressed="true"]{border-color:var(--good);background:color-mix(in srgb,var(--good) 10%,var(--surface))}.fit-opt:focus-visible{outline:3px solid var(--hivis);outline-offset:2px}.fit-ico{font-size:1.6rem}
+  .fit-done h2{font-family:var(--font-display);font-weight:800;font-size:clamp(1.6rem,4vw,2.2rem);margin:4px 0 6px;outline:none}.fit-done{margin-bottom:16px}
+  .fit-why{list-style:none;padding:0;margin:0;display:grid;gap:6px}.fit-why li{display:flex;gap:8px;align-items:flex-start}.fit-why .icon{color:var(--good);margin-top:3px;flex:none}.fit-why-title{margin:0}.fit-end{margin-top:20px}
+  @media (max-width:640px){.result{grid-template-columns:1fr}.result .media{min-height:150px}}</style>`,
+  extra: '<script src="js/fit.js"></script>\n'
+}));
+
+/* ---------------- COST & TIME TO LEARN ---------------- */
+const CC_FAQ = [
+  ['How much does it cost to learn a trade in Nigeria?', 'It depends on the trade, the town and the master. Costs can include a training fee (once or monthly), tools and materials, transport and feeding, the freedom ceremony and a trade test. Ask the master for every cost at the start, then use this calculator to add them up.'],
+  ['Are the naira amounts on this page real prices?', 'No. The starting numbers are examples so you can see how the calculator works. Change every number to the real price the master and tool sellers near you tell you.'],
+  ['How long does it take to learn a trade?', 'Each trade page shows a typical range, for example a few months for some beauty and digital skills and 2 to 4 years for trades like auto mechanics. Your own master may need more or less time.']
+];
+written.push(page({
+  file: 'cost.html', page: 'planner',
+  title: `Cost and time to learn a trade: free calculator`,
+  description: 'Work out the cost and time to learn a trade in Nigeria: training months, monthly fee, tools, freedom and trade test, with a month-by-month plan.',
+  jsonld: [faqLD(CC_FAQ), { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Cost and time to learn calculator', applicationCategory: 'EducationalApplication', operatingSystem: 'Any', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'NGN' }, inLanguage: 'en-NG' }],
+  main: `
+  <section class="mat page-head">
+    <div class="wrap">
+      <p class="crumbs"><a href="${link('', 'index.html')}">Home</a><span>/</span><a href="tools.html" data-i18n="nav.tools">Apprentice Tools</a><span>/</span><span>Cost &amp; time</span></p>
+      <h1>Cost &amp; time to learn</h1>
+      <p class="answer-box"><b data-i18n="trade.quick">Quick answer</b>: add up <strong>every</strong> cost before you start: the training fee, tools, transport and feeding, the freedom ceremony and the trade test. Choose a trade, then type the real prices from the master. The starting numbers are only <strong>examples</strong>.</p>
+    </div>
+  </section>
+  <section class="section"><div class="wrap cc-layout">
+    <form class="panel" id="cc-form" novalidate>
+      <h2>Your numbers</h2>
+      <p class="callout"><strong>Example numbers, not facts.</strong> Prices differ from town to town and master to master. Fields marked “Example” are there to show how it works: change them.</p>
+      <div class="form-grid" style="margin-top:16px">
+        <div class="field full"><label for="cc-trade">Trade</label><select id="cc-trade"></select><span class="hint" id="cc-trade-hint"></span></div>
+        <div class="field"><label for="cc-months">Months of apprenticeship</label><input type="number" id="cc-months" min="1" max="96" value="12" inputmode="numeric"><span class="hint">We start with the shortest typical time.</span></div>
+        <div class="field"><label for="cc-date">Start date</label><input type="date" id="cc-date"></div>
+        <div class="field"><label for="cc-fee">Training fee per month (₦) <span class="cc-ex" data-badge="cc-fee">Example: change me</span></label><input type="number" id="cc-fee" min="0" step="500" value="0" inputmode="numeric"><span class="hint">0 if you pay once or nothing.</span></div>
+        <div class="field"><label for="cc-tools">Tools and materials (₦) <span class="cc-ex" data-badge="cc-tools">Example: change me</span></label><input type="number" id="cc-tools" min="0" step="1000" value="0" inputmode="numeric"><span class="hint">Your own starter tools, uniform or safety gear.</span></div>
+        <div class="field"><label for="cc-start">One-time fee at the start (₦) <span class="cc-ex" data-badge="cc-start">Example: change me</span></label><input type="number" id="cc-start" min="0" step="500" value="0" inputmode="numeric"><span class="hint">A registration or full fee paid once. Ask the master.</span></div>
+        <div class="field"><label for="cc-monthly">Transport and feeding per month (₦) <span class="cc-ex" data-badge="cc-monthly">Example: change me</span></label><input type="number" id="cc-monthly" min="0" step="500" value="0" inputmode="numeric"><span class="hint">0 if the master feeds you or you live close.</span></div>
+        <div class="field"><label for="cc-freedom">Freedom ceremony (₦) <span class="cc-ex" data-badge="cc-freedom">Example: change me</span></label><input type="number" id="cc-freedom" min="0" step="500" value="0" inputmode="numeric"><span class="hint">Ask now, not at the end.</span></div>
+        <div class="field"><label for="cc-test">Trade test or certificate (₦) <span class="cc-ex" data-badge="cc-test">Example: change me</span></label><input type="number" id="cc-test" min="0" step="500" value="0" inputmode="numeric"><span class="hint">Ask your state trade test centre or NABTEB.</span></div>
+        <div class="field full"><label for="cc-save">Months to save for the start-up money</label><select id="cc-save"><option value="1">1 month</option><option value="3" selected>3 months</option><option value="6">6 months</option><option value="12">12 months</option></select></div>
+      </div>
+      <div class="row-actions" style="margin-top:16px"><button type="button" class="btn btn-ghost btn-sm" id="cc-reset">Back to examples</button><button type="button" class="btn btn-ghost btn-sm" id="cc-keep">Save on this phone</button><span class="note" id="cc-msg" aria-live="polite"></span></div>
+    </form>
+    <div>
+      <div class="panel cc-result" id="cc-out" aria-live="polite"></div>
+      <div class="row-actions cc-actions"><button type="button" class="btn btn-primary" id="cc-print">🖨️ Print my plan</button><button type="button" class="btn btn-ghost" id="cc-share">📣 Share my plan</button><a class="btn btn-ghost" href="ask-a-master.html">Questions to ask a master</a></div>
+    </div>
+  </div></section>
+  <section class="section band"><div class="wrap" style="max-width:860px"><h2 data-i18n="trade.faq">Questions people ask</h2>${faqHTML(CC_FAQ)}</div></section>
+  <style>.cc-layout{display:grid;gap:24px;align-items:start}@media(min-width:960px){.cc-layout{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}.cc-layout>div{position:sticky;top:90px}}
+  .cc-ex{display:inline-block;font-size:.72rem;font-weight:700;background:var(--warn-bg);color:var(--warn-ink);padding:1px 8px;border-radius:99px;margin-left:4px;white-space:nowrap}.cc-ex[hidden]{display:none}
+  .cc-total{display:grid;gap:2px;padding:16px;border-radius:12px;background:var(--surface-2);margin-bottom:12px}.cc-total span{font-weight:600}.cc-total b{font-family:var(--font-display);font-size:clamp(2.2rem,7vw,3rem);line-height:1;color:var(--good)}.cc-total small{color:var(--muted)}
+  .cc-split{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}.cc-split div{border:1px solid var(--line);border-radius:10px;padding:10px}.cc-split small{display:block;color:var(--muted);font-size:.8rem}.cc-split b{font-size:1.05rem}
+  .cc-result h3{margin:16px 0 8px}.cc-steps{padding-left:20px;display:grid;gap:8px}.cc-when{display:inline-block;font-family:var(--font-mono);font-size:.82rem;font-weight:500;color:var(--good);min-width:96px}.cc-path li{margin:6px 0}.cc-warn{margin-bottom:12px}.cc-actions{margin-top:14px}
+  @media print{header,footer,.page-head,#cc-form,.cc-actions,.band,nav{display:none!important}.cc-layout{display:block}.section{padding:0!important}}</style>`,
+  extra: '<script src="js/cost.js"></script>\n'
+}));
+
+/* ---------------- WHAT'S NEW ---------------- */
+written.push(page({
+  file: 'whats-new.html', page: 'whatsnew',
+  title: `What's new on Apprentice Pathways Explorer`,
+  description: 'New tools from the ByteBusters team at Yewa College: a 10-question trade quiz, a cost and time calculator, and a shareable Ask a Master checklist.',
+  main: `
+  <section class="mat page-head"><div class="wrap">
+    <p class="crumbs"><a href="${link('', 'index.html')}">Home</a><span>/</span><span>What's new</span></p>
+    <h1>What's new</h1>
+    <p class="answer-box"><b>In short</b>: the ByteBusters team at Yewa College added three tools to help you choose a trade, plan the money and time, and ask a master the right questions. They work on any phone and need no account.</p>
+  </div></section>
+  <section class="section"><div class="wrap tool-grid">
+    <a class="tool-card" href="which-trade.html"><span class="tool-num">1</span><h2>Which trade fits me?</h2><p>Answer 10 quick questions with one tap each. You get your top 3 trades, and the site tells you <b>why</b> each one suits you, like "you like fixing things" or "it fits your budget".</p><span class="tool-go">Take the quiz →</span></a>
+    <a class="tool-card" href="cost.html"><span class="tool-num">2</span><h2>Cost &amp; time to learn</h2><p>Pick a trade and type the months, the monthly fee and the tools. The calculator adds it all up, shows what to pay and when, and turns the trade's steps into a month-by-month plan. The starting prices are only examples: you change them to real ones.</p><span class="tool-go">Work it out →</span></a>
+    <a class="tool-card" href="ask-a-master.html"><span class="tool-num">3</span><h2>Ask a Master, now shareable</h2><p>The 10 questions to ask before you join a workshop now have big tick boxes, a counter, a picture card you can save or send, and a WhatsApp button.</p><span class="tool-go">Open the checklist →</span></a>
+  </div></section>
+  <section class="section band"><div class="wrap" style="max-width:860px">
+    <h2>Who made this?</h2>
+    <p>These tools were planned, coded and tested by <b>the ByteBusters team at Yewa College</b>, Ilaro, Ogun State. We tried every new tool on a small phone screen and on a laptop before putting it online.</p>
+    <p class="note">Your answers and numbers stay on your phone. Nothing is sent to us.</p>
+  </div></section>`
+}));
+
 /* ---------------- ABOUT ---------------- */
 written.push(page({
   file: 'about.html', page: 'about',
@@ -918,6 +1053,10 @@ Key facts:
 
 ## Tools
 - [Pathway Finder quiz and learning plan](${base}/planner.html)
+- [Which trade fits me?](${base}/which-trade.html): 10 one-tap questions, top 3 trades with reasons
+- [Cost & time to learn](${base}/cost.html): calculator for training months, fees, tools, freedom and trade test; example prices are labelled as examples
+- [Ask a Master](${base}/ask-a-master.html): 10 questions to ask before joining a workshop, printable and shareable
+- [What's new](${base}/whats-new.html): the latest tools from the ByteBusters team at Yewa College
 - [Programmes, trade tests and help in every state](${base}/opportunities.html)
 - [Apprenticeship Agreement Builder](${base}/agreement.html): a fair written agreement between master and apprentice, with a fairness check
 - [Skill Passport](${base}/passport.html): a logbook of trade skills confirmed by the master with a PIN, shareable as a signed link
@@ -948,7 +1087,7 @@ fs.writeFileSync(path.join(OUT, 'manifest.webmanifest'), JSON.stringify({
   icons: [{ src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' }, { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }, { src: 'icons/icon.svg', sizes: 'any', type: 'image/svg+xml' }]
 }, null, 2));
 
-const assets = ['css/style.css', 'js/data.js', 'js/render.js', 'js/scenes.js', 'js/config.js', 'js/i18n.js', 'js/app.js', 'js/tools.js', 'js/vendor/qrcode.js', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png'];
+const assets = ['css/style.css', 'js/data.js', 'js/render.js', 'js/scenes.js', 'js/config.js', 'js/i18n.js', 'js/app.js', 'js/tools.js', 'js/fit.js', 'js/cost.js', 'js/master-card.js', 'js/vendor/qrcode.js', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png'];
 // Core pages are saved for offline use straight away; each trade page is saved the first time it is opened.
 const precache = ['./'].concat(written.filter((f) => f !== '404.html' && !f.startsWith('trade/') && !f.startsWith('category/')), assets);
 const hash = crypto.createHash('sha1');

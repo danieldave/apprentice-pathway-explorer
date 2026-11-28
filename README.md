@@ -67,3 +67,9 @@ Programme details (SUPA, TVET, 3MTT, NDE, trade tests) change often. They were c
 
 ## Ask a Master (`/ask-a-master.html`)
 A printable card with the 10 questions to ask a master before joining a workshop, each with what a good answer sounds like. Tick boxes are remembered on the phone. Linked from the Apprentice Tools page as tool D.
+
+## New: Which trade fits me?, Cost & time to learn, shareable Ask a Master
+Built by the ByteBusters team at Yewa College. Listed in kid-friendly words at `/whats-new.html`.
+- **Which trade fits me?** (`which-trade.html`, `js/fit.js`): 10 one-tap questions, top 3 trades with reasons, linked to the trade pages.
+- **Cost & time to learn** (`cost.html`, `js/cost.js`): months, monthly fee, tools, one-time fee, transport/feeding, freedom and trade test → total, money plan, weekly amount and a month-by-month plan from the trade's own steps. Starting prices are **examples** and are labelled "Example: change me". Every trade page links to it.
+- **Ask a Master** now has real tick buttons (keyboard-friendly), a counter, a PNG picture card and a WhatsApp button (`js/master-card.js`).
