@@ -772,3 +772,19 @@ legend { font: 800 1.15rem var(--font-body); margin-bottom: 12px; color: var(--i
   .nav-list a { padding: 12px; font-size: 1.05rem; }
   .lang-pick { margin-left: auto; order: 2; }
 }
+
+/* Reflow (WCAG 1.4.4 / 1.4.10): on wide screens the menu wraps onto a second line instead of
+   running off-screen when a visitor enlarges the text. */
+@media (min-width: 1081px) { .header-row { flex-wrap: wrap; } .site-nav { min-width: 0; } .nav-list { flex-wrap: wrap; } }
+/* Small phones (320px) and enlarged text: the header row may wrap; the brand shrinks before anything spills. */
+.header-row { flex-wrap: wrap; row-gap: 8px; }
+.brand { min-width: 0; }
+.brand > span { min-width: 0; overflow-wrap: break-word; }
+@media (max-width: 400px) {
+  .header-row { gap: 8px; }
+  .brand { font-size: 1.05rem; flex: 1 1 0; }
+  .lang-pick { margin-left: 0; }
+  .lang-pick select { max-width: 88px; }
+}
+.section-head { flex-wrap: wrap; }
+.section-head > * { min-width: 0; }

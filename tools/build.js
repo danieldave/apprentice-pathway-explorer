@@ -166,7 +166,8 @@ function scripts(root, page, extra) {
 <script src="${root}js/config.js"></script>
 <script src="${root}js/i18n.js"></script>
 <script src="${root}js/app.js"></script>
-${extra || ''}</body>
+${extra || ''}<script src="${root}a11y.js" defer></script>
+</body>
 </html>
 `;
 }
